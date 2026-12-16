@@ -1,0 +1,2372 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أسفار طيبة للحج و العمرة | Asfar Tayba - Torre-Pacheco, Murcia</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Amiri, Cairo, Cinzel & Plus Jakarta Sans (100% Full Arabic, Spanish ñ/á/é/í/ó/ú, French & English support) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800;900&family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldRoyal: '#064E3B',
+            emeraldDeep: '#043927',
+            emeraldLight: '#0D7A5F',
+            goldRoyal: '#D4AF37',
+            goldDark: '#B48A28',
+            goldLight: '#F3E5AB',
+            ivoryBg: '#FAF8F5',
+            slateDark: '#1E293B'
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'Plus Jakarta Sans', 'sans-serif'],
+            amiri: ['Amiri', 'Cinzel', 'serif'],
+            jakarta: ['Plus Jakarta Sans', 'Cairo', 'sans-serif'],
+            cinzel: ['Cinzel', 'Amiri', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1E293B;
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    html[dir="ltr"] body {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+    }
+
+    .font-spiritual {
+      font-family: 'Amiri', 'Cinzel', serif;
+    }
+
+    /* Subtle Islamic Geometric Pattern */
+    .islamic-pattern {
+      background-color: #064E3B;
+      background-image: radial-gradient(rgba(212, 175, 55, 0.16) 1.2px, transparent 1.2px),
+                        radial-gradient(rgba(212, 175, 55, 0.08) 1.2px, #064E3B 1.2px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+    }
+
+    .gold-gradient {
+      background: linear-gradient(135deg, #D4AF37 0%, #B48A28 100%);
+    }
+
+    .emerald-gradient {
+      background: linear-gradient(135deg, #064E3B 0%, #043927 100%);
+    }
+
+    .page-view {
+      display: none;
+      animation: fadeSlideUp 0.35s ease forwards;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Strict Modal Isolation: Never leaks into normal page flow */
+    .strict-modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(6px);
+      padding: 0.75rem;
+    }
+
+    .strict-modal-overlay.is-open {
+      display: flex;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #FAF8F5; }
+    ::-webkit-scrollbar-thumb { background: #064E3B; border-radius: 9999px; }
+  </style>
+</head>
+<body class="antialiased selection:bg-goldRoyal selection:text-emeraldDeep">
+
+  <!-- ==================== TOP CONTACT BAR ==================== -->
+  <div class="bg-emeraldDeep text-white text-xs sm:text-sm py-2.5 px-4 border-b border-goldRoyal/30">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center gap-4 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 text-goldLight font-semibold">
+          <i class="fa-solid fa-location-dot text-goldRoyal"></i>
+          <span id="topLocationDisplay">Torre-Pacheco, Murcia, España</span>
+        </span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-emerald-100">
+          <i class="fa-solid fa-award text-goldRoyal"></i>
+          <span id="topSloganDisplay">لسنا الوحيدين لكننا الأفضل</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4 flex-wrap">
+        <a id="topEmailLink" href="mailto:asfartayba@outlook.com" class="hidden sm:inline-flex items-center gap-1.5 text-emerald-100 hover:text-goldRoyal transition">
+          <i class="fa-solid fa-envelope text-goldRoyal"></i>
+          <span id="topEmailDisplay">asfartayba@outlook.com</span>
+        </a>
+        <a id="topWaLink" href="https://wa.me/34632505276" target="_blank" class="inline-flex items-center gap-1.5 font-bold text-white hover:text-goldRoyal transition">
+          <i class="fa-brands fa-whatsapp text-green-400 text-base"></i>
+          <span id="topManagerDisplay">الأستاذ ناجي الرايس</span>:
+          <span id="topPhoneDisplay" dir="ltr">+34 632 50 52 76</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER & NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-md border-b border-goldRoyal/20">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center gap-3">
+      
+      <!-- Brand Logo (5 Clicks Secret Admin Trigger) -->
+      <div id="secretLogoTrigger" onclick="handleLogoClick()" title="أسفار طيبة للحج و العمرة" class="flex items-center gap-3 cursor-pointer select-none group">
+        <div id="headerLogoBox" class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl emerald-gradient border-2 border-goldRoyal flex items-center justify-center shadow-lg overflow-hidden group-hover:scale-105 transition shrink-0">
+          <svg class="w-8 h-8 text-goldRoyal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#043927"/>
+            <path d="M3 7l9 5 9-5" stroke="#D4AF37" stroke-width="2"/>
+            <path d="M12 12v10" stroke="#D4AF37" stroke-width="1.8"/>
+            <path d="M6.5 9.2l5.5 3 5.5-3" stroke="#F3E5AB" stroke-width="1.5" stroke-dasharray="2 2"/>
+          </svg>
+        </div>
+        <div>
+          <h1 id="headerBrandName" class="text-base sm:text-xl font-black text-emeraldRoyal leading-tight">أسفار طيبة للحج و العمرة</h1>
+          <p id="headerBrandSub" class="text-[10px] sm:text-xs font-extrabold tracking-wider text-goldDark uppercase">ASFAR TAYBA • AGENCIA DE VIAJES</p>
+        </div>
+      </div>
+
+      <!-- Desktop Dynamic Navigation -->
+      <nav class="hidden lg:flex items-center gap-1" id="desktopNav">
+        <!-- Populated dynamically -->
+      </nav>
+
+      <!-- Language Switcher (AR / ES / FR / EN) + CTA -->
+      <div class="flex items-center gap-2">
+        <div id="langSwitcherGroup" class="flex bg-ivoryBg p-1 rounded-xl border border-goldRoyal/30">
+          <button onclick="setLanguage('ar')" id="lang-ar" class="lang-btn px-2 py-1 rounded-lg text-xs font-extrabold bg-emeraldRoyal text-white transition">عربي</button>
+          <button onclick="setLanguage('es')" id="lang-es" class="lang-btn px-2 py-1 rounded-lg text-xs font-extrabold text-slateDark hover:text-emeraldRoyal transition">ES</button>
+          <button onclick="setLanguage('fr')" id="lang-fr" class="lang-btn px-2 py-1 rounded-lg text-xs font-extrabold text-slateDark hover:text-emeraldRoyal transition">FR</button>
+          <button onclick="setLanguage('en')" id="lang-en" class="lang-btn px-2 py-1 rounded-lg text-xs font-extrabold text-slateDark hover:text-emeraldRoyal transition">EN</button>
+        </div>
+
+        <button id="headerBookBtn" onclick="switchPage('booking')" class="hidden sm:inline-flex items-center gap-2 gold-gradient text-emeraldDeep font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow hover:opacity-95 transition">
+          <i class="fa-solid fa-kaaba"></i>
+          <span id="headerBookBtnText" data-i18n="btn_book_now">احجز الآن</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-emeraldRoyal text-white">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-2 shadow-xl">
+      <!-- Populated dynamically -->
+    </div>
+  </header>
+
+  <!-- ==================== PAGE 1: HOME (الرئيسية) ==================== -->
+  <section id="view-home" class="page-view active">
+    
+    <!-- Luxury Hero Section -->
+    <div class="relative min-h-[580px] flex items-center overflow-hidden islamic-pattern text-white">
+      <img id="heroBgImg" src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1920&q=80" 
+           alt="المسجد الحرام - مكة المكرمة" 
+           onerror="this.src='https://placehold.co/1920x1080/064E3B/D4AF37?text=Asfar+Tayba+Hajj+%26+Umrah'"
+           class="absolute inset-0 w-full h-full object-cover opacity-35 mix-blend-luminosity" />
+      <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep via-emeraldRoyal/80 to-emeraldDeep/75"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 py-14 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md border border-goldRoyal/50 px-4 py-1.5 rounded-full text-goldLight text-xs sm:text-sm font-bold mb-5">
+              <span>🇪🇸 🇪🇺</span>
+              <span data-i18n="hero_badge">الانطلاقة من مدريد وإسبانيا • SALIDAS DESDE MADRID</span>
+            </div>
+
+            <p class="font-spiritual text-2xl sm:text-3xl text-goldRoyal mb-3">
+              ﴿ وَأَذِّن فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا ﴾
+            </p>
+
+            <h2 class="text-3xl sm:text-5xl font-black leading-tight mb-4" data-i18n="hero_title">
+              سجل معنا لرحلة <span class="text-goldRoyal">الحج 1448هـ</span> وعمرة رمضان 2027
+            </h2>
+
+            <p class="text-base sm:text-lg text-emerald-100 leading-relaxed mb-7 max-w-2xl" data-i18n="hero_desc">
+              نتشرف بخدمتكم من إسبانيا (مورسيا، مدريد وجميع المدن) نحو البقاع المقدسة. تنظيم متكامل بإشراف الأستاذ ناجي الرايس، فنادق قريبة من الحرمين الشريفين وتأطير ديني وإداري شامل.
+            </p>
+
+            <div class="flex flex-wrap gap-3.5">
+              <button onclick="switchPage('umrah')" class="gold-gradient text-emeraldDeep font-extrabold px-6 py-4 rounded-2xl shadow-xl hover:scale-[1.02] transition flex items-center gap-2 text-sm sm:text-base">
+                <i class="fa-solid fa-moon"></i>
+                <span data-i18n="hero_cta1">عروض عمرة رمضان 2027</span>
+              </button>
+              <button onclick="switchPage('hajj')" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-bold px-6 py-4 rounded-2xl transition flex items-center gap-2 text-sm sm:text-base">
+                <i class="fa-solid fa-kaaba text-goldRoyal"></i>
+                <span data-i18n="hero_cta2">تسجيل الحج 1448هـ / 2027</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Highlight Flyer Card: Hajj 1448H & Ramadan 2027 Quick Summary -->
+          <div class="lg:col-span-5 bg-white/95 text-slateDark rounded-3xl p-6 shadow-2xl border-t-8 border-goldRoyal">
+            <div class="text-center border-b border-gray-200 pb-4 mb-4">
+              <span class="inline-block bg-emeraldRoyal text-goldRoyal text-xs font-black px-3 py-1 rounded-full mb-2">1448هـ / 2027</span>
+              <h3 class="text-xl font-black text-emeraldRoyal" data-i18n="flyer_card_title">عروض عمرة رمضان 2027 — الانطلاقة من مدريد</h3>
+              <p class="text-xs font-bold text-goldDark mt-1" id="flyerCardSlogan">لسنا الوحيدين لكننا الأفضل</p>
+            </div>
+
+            <div class="space-y-3 text-sm">
+              <div class="bg-ivoryBg p-3.5 rounded-2xl border border-goldRoyal/30 flex justify-between items-center">
+                <div>
+                  <div class="font-black text-emeraldRoyal">01 فبراير 2027 ➔ 15 فبراير 2027</div>
+                  <div class="text-xs text-gray-600 font-bold">15 يوماً / 15 Días • شاملة الخدمات</div>
+                </div>
+                <div class="text-xl font-black text-goldDark bg-emeraldDeep px-3.5 py-1.5 rounded-xl">1650 €</div>
+              </div>
+
+              <div class="bg-ivoryBg p-3.5 rounded-2xl border border-goldRoyal/30 flex justify-between items-center">
+                <div>
+                  <div class="font-black text-emeraldRoyal">07 فبراير 2027 ➔ 14 مارس 2027</div>
+                  <div class="text-xs text-gray-600 font-bold">35 يوماً / 35 Días • رمضان كامل</div>
+                </div>
+                <div class="text-xl font-black text-goldDark bg-emeraldDeep px-3.5 py-1.5 rounded-xl">2450 €</div>
+              </div>
+
+              <div class="bg-ivoryBg p-3.5 rounded-2xl border border-goldRoyal/30 flex justify-between items-center">
+                <div>
+                  <div class="font-black text-emeraldRoyal">25 فبراير 2027 ➔ 11 مارس 2027</div>
+                  <div class="text-xs text-gray-600 font-bold">15 يوماً / 15 Días • العشر الأواخر</div>
+                </div>
+                <div class="text-xl font-black text-goldDark bg-emeraldDeep px-3.5 py-1.5 rounded-xl">2290 €</div>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-gray-200 flex items-center justify-between gap-2">
+              <div class="text-xs font-bold text-gray-600">
+                <i class="fa-solid fa-user-tie text-emeraldRoyal"></i> <span id="cardManagerName">الأستاذ ناجي الرايس</span>
+              </div>
+              <a id="cardWaBtn" href="https://wa.me/34632505276" target="_blank" class="bg-green-600 hover:bg-green-700 text-white text-xs font-black px-4 py-2.5 rounded-xl flex items-center gap-1.5 shadow">
+                <i class="fa-brands fa-whatsapp text-base"></i> <span dir="ltr">+34 632 50 52 76</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Filter Bar -->
+        <div class="mt-10 bg-white text-slateDark rounded-3xl p-5 shadow-2xl border-t-4 border-goldRoyal">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+            <div>
+              <label class="block text-xs font-extrabold text-emeraldRoyal uppercase mb-1.5" data-i18n="search_type">نوع الرحلة / التصنيف</label>
+              <select id="quickType" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal"></select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-extrabold text-emeraldRoyal uppercase mb-1.5" data-i18n="search_city">مدينة الانطلاق</label>
+              <select id="quickCity" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal"></select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-extrabold text-emeraldRoyal uppercase mb-1.5" data-i18n="search_hotel">تصنيف الفنادق</label>
+              <select id="quickHotel" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal">
+                <option value="all" data-i18n="opt_all_hotels">جميع الفنادق المعتمدة</option>
+                <option value="5">5★ إطلالة مباشرة على الحرم</option>
+                <option value="4">4★ المنطقة المركزية</option>
+                <option value="3">3★ فنادق اقتصادية مريحة</option>
+              </select>
+            </div>
+
+            <button onclick="applyQuickSearch()" class="w-full emerald-gradient hover:opacity-95 text-white font-extrabold py-3.5 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-magnifying-glass text-goldRoyal"></i>
+              <span data-i18n="search_btn">بحث عن الباقات</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Customizable 4 KPI Stats Strip -->
+    <div id="statsStripSection" class="bg-white border-b border-gray-200 py-8">
+      <div id="statsGrid" class="max-w-7xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-5 text-center"></div>
+    </div>
+
+    <!-- Featured Packages Section -->
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-extrabold tracking-widest uppercase text-goldDark bg-goldLight/40 px-4 py-1.5 rounded-full" data-i18n="feat_pill">باقات الحج والعمرة 2027</span>
+        <h3 class="text-3xl sm:text-4xl font-black text-emeraldRoyal mt-3" data-i18n="feat_title">عروض أسفار طيبة المميزة</h3>
+        <p class="text-gray-600 mt-2 text-sm sm:text-base" data-i18n="feat_sub">اختر نوع الغرفة لحساب السعر باليورو (€) أو تصفح البرنامج التفصيلي لكل رحلة.</p>
+      </div>
+
+      <div id="homeFeaturedPackages" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+
+      <div class="text-center mt-10">
+        <button onclick="switchPage('umrah')" class="inline-flex items-center gap-2 border-2 border-emeraldRoyal text-emeraldRoyal hover:bg-emeraldRoyal hover:text-white font-extrabold px-8 py-3.5 rounded-2xl transition">
+          <span data-i18n="view_all_pkgs">عرض جميع الباقات المتاحة</span>
+          <i class="fa-solid fa-arrow-left rtl:rotate-0 ltr:rotate-180"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Customizable 4 Steps ("خطوات رحلتكم المباركة معنا") -->
+    <div id="stepsSection" class="islamic-pattern text-white py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-goldRoyal" data-i18n="step_pill">خدمة متكاملة من إسبانيا</span>
+          <h3 class="text-3xl font-black mt-2" data-i18n="step_title">خطوات رحلتكم المباركة معنا</h3>
+        </div>
+        <div id="stepsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </div>
+
+    <!-- Customizable Testimonials ("شهادات المعتمرين والحجاج") -->
+    <div id="testimonialsSection" class="max-w-7xl mx-auto px-4 py-16">
+      <div class="text-center mb-12">
+        <h3 class="text-3xl font-black text-emeraldRoyal" data-i18n="testi_title">شهادات المعتمرين والحجاج</h3>
+        <p class="text-gray-600 mt-2" data-i18n="testi_sub">ثقة عائلاتنا هي أعظم وسام نفخر به</p>
+      </div>
+      <div id="testimonialsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 2: UMRAH PACKAGES (باقات العمرة) ==================== -->
+  <section id="view-umrah" class="page-view">
+    <div class="islamic-pattern text-white py-14 px-4">
+      <div class="max-w-7xl mx-auto text-center">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-goldRoyal">1448هـ / 2027 • SALIDAS DESDE ESPAÑA</span>
+        <h2 class="text-3xl sm:text-5xl font-black mt-2 mb-3" data-i18n="umrah_page_title">باقات العمرة المتكاملة</h2>
+        <p class="text-emerald-100 max-w-2xl mx-auto text-sm sm:text-base" data-i18n="umrah_page_sub">اختر نوع الغرفة (رباعية، ثلاثية، ثنائية) لحساب السعر الفوري للشخص باليورو (€).</p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 py-12">
+      <div class="flex flex-wrap justify-between items-center gap-4 mb-10 bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
+        <div id="umrahCategoryTabs" class="flex flex-wrap gap-2"></div>
+        <div class="flex items-center gap-2">
+          <label class="text-xs font-extrabold text-emeraldRoyal" data-i18n="filter_city_label">مدينة الانطلاق:</label>
+          <select id="umrahCityFilter" onchange="renderUmrahGrid()" class="bg-ivoryBg border border-gray-200 rounded-xl px-3 py-2 text-xs font-bold"></select>
+        </div>
+      </div>
+
+      <div id="umrahPackagesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 3: HAJJ 1448H / 2027 (باقات الحج) ==================== -->
+  <section id="view-hajj" class="page-view">
+    <div class="relative py-16 px-4 islamic-pattern text-white overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=1920&q=80" 
+           alt="الحج 1448هـ - 2027"
+           onerror="this.src='https://placehold.co/1920x800/043927/D4AF37?text=Hajj+1448H+2027'"
+           class="absolute inset-0 w-full h-full object-cover opacity-25" />
+      <div class="relative z-10 max-w-7xl mx-auto text-center">
+        <span class="inline-block bg-goldRoyal text-emeraldDeep font-black text-xs px-4 py-1.5 rounded-full uppercase mb-3">INSCRÍBETE AL HAJ PARA 2027 • 1448هـ</span>
+        <h2 class="text-3xl sm:text-5xl font-black mb-4" data-i18n="hajj_page_title">سجل معنا لرحلة الحج 1448هـ / 2027</h2>
+        <p class="text-emerald-100 max-w-2xl mx-auto text-base" data-i18n="hajj_page_sub">نتشرف بخدمتكم — Únete a nosotros para una experiencia de Haj única con acompañamiento completo desde España.</p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 py-14">
+      <div id="hajjPackagesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 4: HOTELS & SERVICES (الفنادق والخدمات) ==================== -->
+  <section id="view-hotels" class="page-view">
+    <div class="islamic-pattern text-white py-14 px-4 text-center">
+      <h2 class="text-3xl sm:text-5xl font-black mb-3" data-i18n="hotels_page_title">الفنادق المعتمدة والخدمات</h2>
+      <p class="text-emerald-100 max-w-2xl mx-auto" data-i18n="hotels_page_sub">اضغط على أي فندق لمعاينة جميع الصور والتفاصيل والمسافة عن الحرم الشريف.</p>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 py-12">
+      <div class="flex flex-wrap justify-between items-center gap-4 mb-8 bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterHotels('all')" id="htab-all" class="htab px-4 py-2 rounded-xl text-xs font-extrabold bg-emeraldRoyal text-white">جميع الفنادق</button>
+          <button onclick="filterHotels('5')" id="htab-5" class="htab px-4 py-2 rounded-xl text-xs font-extrabold bg-ivoryBg text-slateDark">5★ نجوم</button>
+          <button onclick="filterHotels('4')" id="htab-4" class="htab px-4 py-2 rounded-xl text-xs font-extrabold bg-ivoryBg text-slateDark">4★ نجوم</button>
+          <button onclick="filterHotels('3')" id="htab-3" class="htab px-4 py-2 rounded-xl text-xs font-extrabold bg-ivoryBg text-slateDark">3★ نجوم</button>
+        </div>
+        <select id="hotelCityFilter" onchange="renderHotelsGrid()" class="bg-ivoryBg border border-gray-200 rounded-xl px-4 py-2 text-xs font-bold">
+          <option value="all">مكة المكرمة والمدينة المنورة</option>
+          <option value="makkah">مكة المكرمة فقط</option>
+          <option value="madinah">المدينة المنورة فقط</option>
+        </select>
+      </div>
+
+      <div id="hotelsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-14"></div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 5: MANASIK GUIDE (دليل المناسك) ==================== -->
+  <section id="view-guide" class="page-view">
+    <div class="islamic-pattern text-white py-14 px-4 text-center">
+      <h2 id="guideMainTitle" class="text-3xl sm:text-5xl font-black mb-3">دليل المعتمر والحاج التفاعلي</h2>
+      <p id="guideMainSub" class="text-emerald-100 max-w-2xl mx-auto">خطوات أداء مناسك العمرة والحج، الأدعية المأثورة، وقائمة تجهيز حقيبة السفر.</p>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <!-- Left Column: Dynamic Manasik Steps -->
+      <div class="lg:col-span-7 space-y-5">
+        <h3 class="text-2xl font-black text-emeraldRoyal flex items-center gap-2">
+          <i class="fa-solid fa-book-open text-goldDark"></i>
+          <span id="guideStepsHeading">أركان وواجبات العمرة بالترتيب</span>
+        </h3>
+        <div id="manasikStepsContainer" class="bg-white p-6 rounded-2xl shadow-md border border-gray-100 space-y-4">
+          <!-- Rendered dynamically from appState.manasik -->
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Travel Checklist -->
+      <div class="lg:col-span-5">
+        <div class="bg-white p-6 rounded-3xl shadow-xl border-t-4 border-goldRoyal sticky top-24">
+          <div class="flex justify-between items-center mb-3">
+            <h3 id="checklistHeading" class="text-xl font-black text-emeraldRoyal">قائمة تجهيز السفر</h3>
+            <span id="checklistPercent" class="text-sm font-black bg-emeraldRoyal text-goldRoyal px-3 py-1 rounded-full">0%</span>
+          </div>
+          <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden mb-5">
+            <div id="checklistBar" class="gold-gradient h-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div id="checklistItems" class="space-y-2.5 text-sm font-bold">
+            <!-- Rendered dynamically from appState.checklist -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 6: BOOKING & CONTACT (الحجز والتواصل) ==================== -->
+  <section id="view-booking" class="page-view">
+    <div class="islamic-pattern text-white py-14 px-4 text-center">
+      <h2 class="text-3xl sm:text-5xl font-black mb-3" data-i18n="book_page_title">الحجز المباشر والتواصل</h2>
+      <p class="text-emerald-100 max-w-2xl mx-auto" data-i18n="book_page_sub">احسب تكلفة رحلتك باليورو (€) وأرسل طلبك مباشرة عبر الواتساب إلى الأستاذ ناجي الرايس.</p>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl shadow-xl border border-gray-100">
+        <h3 class="text-2xl font-black text-emeraldRoyal mb-6" data-i18n="calc_heading">حاسبة الحجز الفوري</h3>
+        
+        <form onsubmit="submitBooking(event)" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-extrabold text-gray-700 mb-1.5" data-i18n="lbl_name">الاسم الكامل</label>
+              <input type="text" id="bookName" required placeholder="Nombre completo / الاسم الكامل" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal" />
+            </div>
+            <div>
+              <label class="block text-xs font-extrabold text-gray-700 mb-1.5" data-i18n="lbl_phone">رقم الهاتف / واتساب</label>
+              <input type="tel" id="bookPhone" required placeholder="+34 6XX XX XX XX" dir="ltr" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-extrabold text-gray-700 mb-1.5" data-i18n="lbl_pkg">اختر الباقة</label>
+              <select id="bookPackage" onchange="recalculateBooking()" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal"></select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-extrabold text-gray-700 mb-1.5" data-i18n="lbl_room">نوع الغرفة</label>
+              <select id="bookRoom" onchange="recalculateBooking()" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal">
+                <option value="quad">غرفة رباعية (Quad)</option>
+                <option value="triple">غرفة ثلاثية (Triple)</option>
+                <option value="double">غرفة ثنائية (Double)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-extrabold text-gray-700 mb-1.5" data-i18n="lbl_adults">عدد المسافرين</label>
+              <input type="number" id="bookAdults" min="1" max="25" value="1" onchange="recalculateBooking()" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal" />
+            </div>
+            <div>
+              <label class="block text-xs font-extrabold text-gray-700 mb-1.5" data-i18n="lbl_city">مدينة الانطلاق</label>
+              <select id="bookCity" class="w-full bg-ivoryBg border border-gray-200 rounded-xl px-4 py-3 text-sm font-bold focus:outline-none focus:border-emeraldRoyal"></select>
+            </div>
+          </div>
+
+          <div class="bg-ivoryBg border-2 border-goldRoyal/50 rounded-2xl p-5 flex flex-wrap justify-between items-center gap-4">
+            <div>
+              <div class="text-xs font-bold text-gray-500" data-i18n="lbl_total">المجموع التقديري</div>
+              <div class="text-xs text-emeraldRoyal font-bold mt-0.5">شامل الطيران، الفنادق، التأشيرة والتنقلات</div>
+            </div>
+            <div class="text-3xl font-black text-emeraldRoyal" id="totalPriceDisplay">1 650 €</div>
+          </div>
+
+          <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-black py-4 rounded-2xl shadow-lg transition flex items-center justify-center gap-2.5 text-base">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span data-i18n="btn_send_wa">إرسال الحجز عبر واتساب</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Office Contact Details -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="emerald-gradient text-white p-7 rounded-3xl shadow-xl">
+          <h4 class="text-xl font-black text-goldRoyal mb-4" id="contactAgencyTitle">أسفار طيبة للحج و العمرة</h4>
+          <p class="text-xs font-bold text-goldLight mb-4" id="contactSlogan">لسنا الوحيدين لكننا الأفضل</p>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-user-tie text-goldRoyal mt-1"></i>
+              <span><strong>المسؤول:</strong> <span id="contactManager">الأستاذ ناجي الرايس</span></span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-location-dot text-goldRoyal mt-1"></i>
+              <span><strong>العنوان:</strong> <span id="contactAddress">Torre-Pacheco, Murcia, España</span></span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-brands fa-whatsapp text-green-400 mt-1 text-base"></i>
+              <span dir="ltr" id="contactPhone">+34 632 50 52 76</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-envelope text-goldRoyal mt-1"></i>
+              <span id="contactEmail">asfartayba@outlook.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="emerald-gradient text-white pt-14 pb-8 border-t-4 border-goldRoyal mt-16">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/15">
+      <div>
+        <h4 id="footerAgencyName" class="text-xl font-black text-goldRoyal mb-2">أسفار طيبة للحج و العمرة</h4>
+        <p class="text-xs font-bold text-goldLight mb-3" id="footerSlogan">لسنا الوحيدين لكننا الأفضل</p>
+        <p id="footerDesc" class="text-sm text-emerald-100 leading-relaxed">وكالة أسفار معتمدة في Torre-Pacheco, Murcia (إسبانيا) لتنظيم رحلات الحج والعمرة بأرقى معايير الجودة والراحة بإشراف الأستاذ ناجي الرايس.</p>
+      </div>
+      <div>
+        <h4 id="footerLinksTitle" class="text-base font-extrabold text-goldRoyal uppercase mb-3">روابط سريعة</h4>
+        <ul id="footerQuickLinksList" class="space-y-2 text-sm text-emerald-100">
+          <!-- Populated dynamically with clickable links -->
+        </ul>
+      </div>
+      <div>
+        <h4 id="footerContactTitle" class="text-base font-extrabold text-goldRoyal uppercase mb-3">تواصل مباشر</h4>
+        <ul class="space-y-2 text-sm text-emerald-100 mb-4">
+          <li><i class="fa-solid fa-user-tie text-goldRoyal"></i> <span id="footerManager">الأستاذ ناجي الرايس</span></li>
+          <li><i class="fa-solid fa-location-dot text-goldRoyal"></i> <span id="footerAddress">Torre-Pacheco, Murcia, España</span></li>
+          <li><i class="fa-solid fa-envelope text-goldRoyal"></i> <span id="footerEmail">asfartayba@outlook.com</span></li>
+        </ul>
+        <a id="footerWaBtn" href="https://wa.me/34632505276" target="_blank" class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-extrabold px-5 py-2.5 rounded-xl text-sm transition">
+          <i class="fa-brands fa-whatsapp text-lg"></i> <span dir="ltr" id="footerPhone">+34 632 50 52 76</span>
+        </a>
+      </div>
+    </div>
+    <div id="footerCopyright" class="text-center text-xs text-emerald-200 pt-6">
+      © 2026 - 2027 أسفار طيبة للحج و العمرة (Asfar Tayba) — Torre-Pacheco, Murcia, España
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="floatingWaBtn" href="https://wa.me/34632505276" target="_blank" class="fixed bottom-5 left-5 z-40 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-full shadow-2xl flex items-center gap-2 font-extrabold text-sm hover:scale-105 transition">
+    <i class="fa-brands fa-whatsapp text-xl"></i>
+    <span id="floatingWaText" class="hidden sm:inline">+34 632 50 52 76</span>
+  </a>
+
+  <!-- ==================== STRICT ISOLATED MODALS (NEVER IN PAGE FLOW) ==================== -->
+
+  <!-- 1. PACKAGE PROGRAM & GALLERY MODAL -->
+  <div id="itineraryModal" class="strict-modal-overlay" onclick="if(event.target===this) closeModal()">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border-t-8 border-goldRoyal p-6 sm:p-8 relative">
+      <button onclick="closeModal()" class="absolute top-4 left-4 rtl:left-4 rtl:right-auto ltr:right-4 ltr:left-auto w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center font-bold">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- 2. INTERACTIVE HOTEL LIGHTBOX MODAL (Multi-Photo Gallery + Full Details) -->
+  <div id="hotelModal" class="strict-modal-overlay" onclick="if(event.target===this) closeHotelModal()">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border-t-8 border-goldRoyal p-5 sm:p-8 relative">
+      <button onclick="closeHotelModal()" class="absolute top-4 left-4 rtl:left-4 rtl:right-auto ltr:right-4 ltr:left-auto z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-gray-200 shadow flex items-center justify-center font-black text-slateDark">✕</button>
+      <div id="hotelModalContent"></div>
+    </div>
+  </div>
+
+  <!-- 3. SECRET ADMIN PASSCODE LOGIN MODAL -->
+  <div id="adminLoginModal" class="strict-modal-overlay" onclick="if(event.target===this) closeAdminLogin()">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl border-t-8 border-emeraldRoyal text-center relative">
+      <button onclick="closeAdminLogin()" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-gray-100 font-bold">✕</button>
+      <div class="w-16 h-16 rounded-2xl emerald-gradient text-goldRoyal flex items-center justify-center mx-auto mb-4 text-2xl shadow-lg">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      <h3 class="text-xl font-black text-emeraldRoyal mb-1">لوحة تحكم الإدارة (Admin CMS)</h3>
+      <p class="text-xs text-gray-500 mb-5">أسفار طيبة للحج و العمرة — أدخل الرمز السري للدخول</p>
+      
+      <form onsubmit="verifyAdminPasscode(event)" class="space-y-4">
+        <input type="password" id="adminPasscodeInput" required placeholder="أدخل الرمز السري..." dir="ltr" class="w-full text-center tracking-widest bg-ivoryBg border-2 border-gray-200 focus:border-emeraldRoyal rounded-xl px-4 py-3 font-black text-base outline-none" />
+        <p id="adminLoginError" class="text-xs font-bold text-red-600 hidden">الرمز السري غير صحيح! حاول مرة أخرى.</p>
+        <button type="submit" class="w-full emerald-gradient text-white font-black py-3.5 rounded-xl shadow-lg hover:opacity-95 transition">
+          دخول إلى لوحة التحكم
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 4. FULL ADMIN CMS DASHBOARD MODAL (7 TABS — STRICTLY HIDDEN UNTIL UNLOCKED) -->
+  <div id="adminOverlay" class="strict-modal-overlay">
+    <div class="bg-white rounded-3xl w-full max-w-6xl h-[92vh] flex flex-col overflow-hidden shadow-2xl border-2 border-goldRoyal">
+      
+      <!-- Admin Header -->
+      <div class="emerald-gradient text-white px-6 py-4 flex flex-wrap justify-between items-center gap-3 shrink-0">
+        <div class="flex items-center gap-3">
+          <i class="fa-solid fa-sliders text-goldRoyal text-xl"></i>
+          <div>
+            <h3 class="font-black text-lg leading-tight">لوحة التحكم الشاملة — أسفار طيبة للحج و العمرة</h3>
+            <p class="text-[11px] text-emerald-200">جميع التعديلات تُحفظ تلقائياً وتظهر فوراً في الموقع</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="resetAllCMSData()" class="bg-red-600/90 hover:bg-red-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+            <i class="fa-solid fa-rotate-left"></i> استعادة الإعدادات الافتراضية
+          </button>
+          <button onclick="closeAdminDashboard()" class="bg-white text-emeraldDeep font-black text-xs px-4 py-2 rounded-xl shadow">
+            إغلاق ومعاينة الموقع ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- Admin Navigation Tabs (1 to 7) -->
+      <div class="bg-ivoryBg border-b border-gray-200 px-4 py-2.5 flex gap-2 overflow-x-auto shrink-0">
+        <button onclick="switchAdminTab('general')" id="atab-general" class="atab px-3.5 py-2 rounded-xl text-xs font-black bg-emeraldRoyal text-white whitespace-nowrap">1. الهوية والتواصل والفوتر والقوائم</button>
+        <button onclick="switchAdminTab('packages')" id="atab-packages" class="atab px-3.5 py-2 rounded-xl text-xs font-black bg-white text-slateDark border whitespace-nowrap">2. الباقات والأسعار والصور</button>
+        <button onclick="switchAdminTab('cities')" id="atab-cities" class="atab px-3.5 py-2 rounded-xl text-xs font-black bg-white text-slateDark border whitespace-nowrap">3. مدن الانطلاق والتصنيفات</button>
+        <button onclick="switchAdminTab('hotels')" id="atab-hotels" class="atab px-3.5 py-2 rounded-xl text-xs font-black bg-white text-slateDark border whitespace-nowrap">4. الفنادق والصور المتعددة</button>
+        <button onclick="switchAdminTab('manasik')" id="atab-manasik" class="atab px-3.5 py-2 rounded-xl text-xs font-black bg-white text-slateDark border whitespace-nowrap">5. دليل المناسك وقائمة السفر</button>
+        <button onclick="switchAdminTab('stats')" id="atab-stats" class="atab px-3.5 py-2 rounded-xl text-xs font-black bg-white text-slateDark border whitespace-nowrap">6. الإحصائيات والخطوات والشهادات</button>
+        <button onclick="switchAdminTab('security')" id="atab-security" class="atab px-3.5 py-2 rounded-xl text-xs font-black bg-white text-slateDark border whitespace-nowrap">7. تغيير الرمز السري</button>
+      </div>
+
+      <!-- Admin Content Body -->
+      <div class="p-6 overflow-y-auto flex-1 space-y-6 bg-gray-50" id="adminBodyContainer">
+        <!-- Populated ONLY when admin panel is opened -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== FULL APPLICATION & SELF-HEALING CMS JAVASCRIPT ==================== -->
+  <script>
+    const STORAGE_KEY = 'asfar_tayba_cms_v2';
+
+    const DEFAULT_DATA = {
+      passcode: 'AT12345@*',
+      general: {
+        agencyNameAr: 'أسفار طيبة للحج و العمرة',
+        agencyNameEs: 'ASFAR TAYBA — Agencia de Viajes para Hajj y Umrah',
+        sloganAr: 'لسنا الوحيدين لكننا الأفضل',
+        sloganEs: 'No somos los únicos, pero somos los mejores',
+        managerName: 'الأستاذ ناجي الرايس',
+        whatsapp: '+34 632 50 52 76',
+        email: 'asfartayba@outlook.com',
+        address: 'Torre-Pacheco, Murcia, España',
+        logoUrl: '',
+        showIcons: true,
+        showBookBtn: true,
+        bookBtnLabelAr: 'احجز الآن',
+        bookBtnLabelEs: 'Reservar Ahora',
+        bookBtnLabelFr: 'Réserver',
+        bookBtnLabelEn: 'Book Now',
+        visibleLangs: { ar: true, es: true, fr: true, en: true },
+        footerLinksTitle: 'روابط سريعة',
+        footerContactTitle: 'تواصل مباشر',
+        footerDesc: 'وكالة أسفار معتمدة في Torre-Pacheco, Murcia (إسبانيا) لتنظيم رحلات الحج والعمرة بأرقى معايير الجودة والراحة بإشراف الأستاذ ناجي الرايس.',
+        copyright: '© 2026 - 2027 أسفار طيبة للحج و العمرة (Asfar Tayba) — Torre-Pacheco, Murcia, España'
+      },
+      navItems: [
+        { id: 'home', labelAr: 'الرئيسية', labelEs: 'Inicio', labelFr: 'Accueil', labelEn: 'Home', icon: 'fa-house', visible: true, inFooter: false },
+        { id: 'umrah', labelAr: 'باقات العمرة', labelEs: 'Paquetes Umrah', labelFr: 'Forfaits Omra', labelEn: 'Umrah Packages', icon: 'fa-moon', visible: true, inFooter: true },
+        { id: 'hajj', labelAr: 'الحج 1448هـ', labelEs: 'Hajj 1448H / 2027', labelFr: 'Hajj 1448H', labelEn: 'Hajj 1448H', icon: 'fa-kaaba', visible: true, inFooter: true },
+        { id: 'hotels', labelAr: 'الفنادق والخدمات', labelEs: 'Hoteles y Servicios', labelFr: 'Hôtels & Services', labelEn: 'Hotels & Services', icon: 'fa-hotel', visible: true, inFooter: true },
+        { id: 'guide', labelAr: 'دليل المناسك', labelEs: 'Guía de Manasik', labelFr: 'Guide Manasik', labelEn: 'Manasik Guide', icon: 'fa-book-open', visible: true, inFooter: true },
+        { id: 'booking', labelAr: 'الحجز والتواصل', labelEs: 'Reservas y Contacto', labelFr: 'Réservation', labelEn: 'Booking & Contact', icon: 'fa-phone-volume', visible: true, inFooter: false }
+      ],
+      stats: [
+        { id: 'st1', value: '+15', labelAr: 'سنة من الخبرة في خدمة ضيوف الرحمن', labelEs: 'Años de experiencia sirviendo a los peregrinos', labelFr: "Ans d'expérience au service des pèlerins", labelEn: 'Years of experience serving pilgrims', visible: true },
+        { id: 'st2', value: '100%', labelAr: 'تأشيرات رسمية وتصاريح نسك مضمونة', labelEs: 'Visados oficiales y permisos Nusuk garantizados', labelFr: 'Visas officiels et permis Nusuk garantis', labelEn: 'Official visas & Nusuk permits guaranteed', visible: true },
+        { id: 'st3', value: '0m', labelAr: 'فنادق مطلة على الحرم في مكة والمدينة', labelEs: 'Hoteles frente al Haram en La Meca y Medina', labelFr: 'Hôtels face au Haram à La Mecque et Médine', labelEn: 'Hotels facing the Haram in Makkah & Madinah', visible: true },
+        { id: 'st4', value: '24/7', labelAr: 'تأطير ديني ورعاية طبية مستمرة', labelEs: 'Acompañamiento religioso y médico continuo', labelFr: 'Encadrement religieux et médical continu', labelEn: 'Continuous religious & medical support', visible: true }
+      ],
+      cities: [
+        { id: 'c1', nameAr: 'مدريد (Madrid)', nameEs: 'Madrid (MAD)', visible: true },
+        { id: 'c2', nameAr: 'مورسيا / أليكانتي (Murcia / Alicante)', nameEs: 'Murcia / Alicante (ALC)', visible: true },
+        { id: 'c3', nameAr: 'برشلونة (Barcelona)', nameEs: 'Barcelona (BCN)', visible: true },
+        { id: 'c4', nameAr: 'ملقة (Málaga)', nameEs: 'Málaga (AGP)', visible: true }
+      ],
+      categories: [
+        { id: 'ramadan', nameAr: 'عمرة رمضان 2027', nameEs: 'Umrah Ramadán 2027', visible: true },
+        { id: 'vip', nameAr: 'عمرة VIP 5★', nameEs: 'Umrah VIP 5★', visible: true },
+        { id: 'eco', nameAr: 'عمرة اقتصادية', nameEs: 'Umrah Económica', visible: true },
+        { id: 'hajj', nameAr: 'الحج 1448هـ / 2027', nameEs: 'Hajj 1448H / 2027', visible: true }
+      ],
+      packages: [
+        {
+          id: 'pkg-ramadan-1',
+          category: 'ramadan',
+          badge: 'عمرة رمضان 2027 • 15 يوماً',
+          title: 'عمرة رمضان 2027 (01 فبراير - 15 فبراير)',
+          departureCity: 'مدريد (Madrid)',
+          dates: 'الانطلاقة: 01 فبراير 2027 — العودة: 15 فبراير 2027',
+          duration: '15 يوماً / 15 Días',
+          makkahHotel: 'فندق قريب من الحرم المكي الشريف',
+          madinahHotel: 'فندق بالمنطقة المركزية بالمدينة المنورة',
+          hotelStars: '4',
+          priceQuad: 1650,
+          priceTriple: 1800,
+          priceDouble: 1990,
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=900&q=80'
+          ],
+          description: 'رحلة عمرة رمضان المبارك من مدريد شاملة تذاكر الطيران، التأشيرة، الإقامة في مكة والمدينة، والتنقلات الداخلية بإشراف الأستاذ ناجي الرايس.',
+          itinerary: [
+            'الانطلاقة من مطار مدريد الدولي نحو الديار المقدسة في 01 فبراير 2027.',
+            'الإقامة في المدينة المنورة وزيارة المسجد النبوي الشريف والروضة ومزارات المدينة.',
+            'الانتقال إلى مكة المكرمة وأداء مناسك العمرة جماعة مع التأطير الديني.',
+            'العودة الميمونة إلى مدريد يوم 15 فبراير 2027.'
+          ]
+        },
+        {
+          id: 'pkg-ramadan-2',
+          category: 'ramadan',
+          badge: 'رمضان كامل • 35 يوماً',
+          title: 'عمرة رمضان الكاملة 2027 (07 فبراير - 14 مارس)',
+          departureCity: 'مدريد (Madrid)',
+          dates: 'الانطلاقة: 07 فبراير 2027 — العودة: 14 مارس 2027',
+          duration: '35 يوماً / 35 Días',
+          makkahHotel: 'فندق قريب من ساحة الحرم المكي',
+          madinahHotel: 'فندق بالمنطقة المركزية بالمدينة المنورة',
+          hotelStars: '4',
+          priceQuad: 2450,
+          priceTriple: 2650,
+          priceDouble: 2950,
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=900&q=80'
+          ],
+          description: 'اغتنم شهر رمضان كاملاً وليلة القدر وعيد الفطر في رحاب الحرمين الشريفين مع مرافقة دينية وإدارية متكاملة طوال 35 يوماً.',
+          itinerary: [
+            'المغادرة من مدريد يوم 07 فبراير 2027.',
+            'قضاء أيام وليالي شهر رمضان المبارك والعشر الأواخر في مكة المكرمة والمدينة المنورة.',
+            'العودة إلى مدريد يوم 14 مارس 2027.'
+          ]
+        },
+        {
+          id: 'pkg-ramadan-3',
+          category: 'ramadan',
+          badge: 'العشر الأواخر • 15 يوماً',
+          title: 'عمرة العشر الأواخر 2027 (25 فبراير - 11 مارس)',
+          departureCity: 'مدريد (Madrid)',
+          dates: 'الانطلاقة: 25 فبراير 2027 — العودة: 11 مارس 2027',
+          duration: '15 يوماً / 15 Días',
+          makkahHotel: 'فندق قريب من الحرم المكي الشريف',
+          madinahHotel: 'فندق بالمنطقة المركزية بالمدينة المنورة',
+          hotelStars: '5',
+          priceQuad: 2290,
+          priceTriple: 2490,
+          priceDouble: 2790,
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=80'
+          ],
+          description: 'عمرة العشر الأواخر من رمضان وإدراك ليلة القدر في المسجد الحرام مع انطلاقة مباشرة من مدريد.',
+          itinerary: [
+            'الانطلاقة من مدريد يوم 25 فبراير 2027.',
+            'التفرغ للعبادة والقيام في العشر الأواخر بمكة المكرمة وزيارة المدينة المنورة.',
+            'العودة إلى مدريد يوم 11 مارس 2027.'
+          ]
+        },
+        {
+          id: 'pkg-hajj-1448',
+          category: 'hajj',
+          badge: 'الحج 1448هـ / 2027 • تسجيل مفتوح',
+          title: 'سجل معنا لرحلة الحج 1448هـ / 2027 (Inscríbete al Haj 2027)',
+          departureCity: 'مدريد (Madrid)',
+          dates: 'موسم الحج 1448هـ / مايو - يونيو 2027',
+          duration: '21 يوماً / 21 Días',
+          makkahHotel: 'فنادق قريبة من الحرم المكي الشريف',
+          madinahHotel: 'فنادق المنطقة المركزية بالمدينة المنورة',
+          hotelStars: '5',
+          priceQuad: 6950,
+          priceTriple: 7450,
+          priceDouble: 8200,
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=80'
+          ],
+          description: 'نتشرف بخدمتكم في رحلة العمر — Únete a nosotros para una experiencia de Haj única. تشمل التأشيرة الرسمية، مخيمات منى وعرفات المكيفة، الهدي، والتأطير الشرعي الكامل.',
+          itinerary: [
+            'التسجيل عبر منصة نسك الرسمية بإشراف فريق أسفار طيبة في إسبانيا.',
+            'الإقامة في المدينة المنورة ومكة المكرمة مع وجبتي الإفطار والعشاء.',
+            'مخيمات مجهزة ومكيفة في مشعري منى وعرفات مع مرافقة علمية وطبية مستمرة.'
+          ]
+        },
+        {
+          id: 'pkg-ramadan-spiritual',
+          category: 'vip',
+          badge: 'رمضان المبارك • إفطار وسحور',
+          title: 'عمرة رمضان الروحانية (15 يوماً)',
+          departureCity: 'مدريد (Madrid)',
+          dates: 'موسم رمضان 1448هـ / 2027',
+          duration: '15 يوماً / 14 ليلة',
+          makkahHotel: 'سويس أوتيل المقام 5★ (20 متر)',
+          madinahHotel: 'بولمان زمزم المدينة 5★ (50 متر)',
+          hotelStars: '5',
+          priceQuad: 2350,
+          priceTriple: 2550,
+          priceDouble: 2850,
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=80'
+          ],
+          description: 'رحلة مباشرة شاملة الإفطار والسحور في أرقى فنادق 5 نجوم أمام الحرم المكي والمسجد النبوي.',
+          itinerary: [
+            'الإقامة في فندق سويس أوتيل المقام 5★ (20 متر عن الحرم).',
+            'الإقامة في فندق بولمان زمزم المدينة 5★ (50 متر عن المسجد النبوي).',
+            'رحلة مباشرة شاملة بوفيه الإفطار والسحور.'
+          ]
+        },
+        {
+          id: 'pkg-baraka-eco',
+          category: 'eco',
+          badge: 'باقة اقتصادية ميسرة',
+          title: 'عمرة البركة الميسرة (14 يوماً)',
+          departureCity: 'مورسيا / أليكانتي (Murcia / Alicante)',
+          dates: 'رحلات شهرية طوال العام',
+          duration: '14 يوماً / 13 ليلة',
+          makkahHotel: 'فندق 4★ المنطقة المركزية (280 متر)',
+          madinahHotel: 'فندق 4★ المركزية الشمالية (180 متر)',
+          hotelStars: '4',
+          priceQuad: 1390,
+          priceTriple: 1520,
+          priceDouble: 1690,
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=900&q=80'
+          ],
+          description: 'باقة اقتصادية متكاملة مناسبة للعائلات والأفراد شاملة الطيران، الفنادق، التأشيرة والمزارات.',
+          itinerary: [
+            '4 ليالٍ بالمدينة المنورة + 9 ليالٍ بمكة المكرمة.',
+            'تأطير ديني شامل وزيارات المزارات التاريخية.'
+          ]
+        }
+      ],
+      hotels: [
+        {
+          id: 'h1',
+          name: 'سويس أوتيل المقام مكة (Swissôtel Al Maqam)',
+          city: 'makkah',
+          stars: '5',
+          distance: '20 متر عن الحرم المكي',
+          description: 'إطلالة مباشرة على الكعبة المشرفة ومدخل مباشر إلى ساحات المسجد الحرام مع بوفيه إفطار وسحور فاخر.',
+          features: ['إطلالة مباشرة على الكعبة', 'مدخل مباشر للحرم المكي', 'بوفيه إفطار وسحور فاخر', 'غرف عائلية واسعة'],
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=80'
+          ]
+        },
+        {
+          id: 'h2',
+          name: 'بولمان زمزم المدينة (Pullman Zamzam Madinah)',
+          city: 'madinah',
+          stars: '5',
+          distance: '50 متر عن المسجد النبوي',
+          description: 'موقع استراتيجي على بعد خطوات من المسجد النبوي الشريف والروضة، غرف عائلية فاخرة وخدمة راقية.',
+          features: ['50 متر عن المسجد النبوي', 'قريب من الروضة الشريفة', 'غرف عائلية فاخرة', 'خدمة راقية 24/7'],
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=900&q=80'
+          ]
+        },
+        {
+          id: 'h3',
+          name: 'فندق فيرمونت برج الساعة (Fairmont Makkah)',
+          city: 'makkah',
+          stars: '5',
+          distance: '0 متر عن صحن المطاف',
+          description: 'أرقى فنادق مكة المكرمة داخل أبراج البيت مع إطلالة بانورامية على الكعبة المشرفة.',
+          features: ['0 متر عن صحن المطاف', 'إطلالة بانورامية على الكعبة', 'داخل أبراج البيت', 'مطاعم عالمية متنوعة'],
+          visible: true,
+          images: [
+            'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80',
+            'https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=900&q=80'
+          ]
+        }
+      ],
+      manasik: {
+        mainTitle: 'دليل المعتمر والحاج التفاعلي',
+        mainSub: 'خطوات أداء مناسك العمرة والحج، الأدعية المأثورة، وقائمة تجهيز حقيبة السفر.',
+        stepsHeading: 'أركان وواجبات العمرة بالترتيب',
+        checklistHeading: 'قائمة تجهيز السفر',
+        steps: [
+          {
+            id: 'm1',
+            num: '1',
+            title: 'الإحرام من الميقات والتلبية',
+            desc: 'الاغتسال والتطيب في البدن، لبس ملابس الإحرام، ثم عقد النية: "لبيك اللهم عمرة" والإكثار من التلبية.',
+            verse: '',
+            visible: true
+          },
+          {
+            id: 'm2',
+            num: '2',
+            title: 'الطواف حول الكعبة المشرفة (7 أشواط)',
+            desc: 'يبدأ كل شوط من الحجر الأسود وينتهي عنده، مع الدعاء بين الركن اليماني والحجر الأسود:',
+            verse: '﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾',
+            visible: true
+          },
+          {
+            id: 'm3',
+            num: '3',
+            title: 'صلاة ركعتين خلف مقام إبراهيم وشرب ماء زمزم',
+            desc: 'صلاة ركعتين سنة الطواف ثم التوجه للشرب من ماء زمزم والدعاء بما تيسر.',
+            verse: '',
+            visible: true
+          },
+          {
+            id: 'm4',
+            num: '4',
+            title: 'السعي بين الصفا والمروة (7 أشواط)',
+            desc: 'البدء بالصفا والختم بالمروة (الذهاب شوط والعودة شوط).',
+            verse: '',
+            visible: true
+          },
+          {
+            id: 'm5',
+            num: '5',
+            title: 'الحلق أو التقصير والتحلل',
+            desc: 'حلق شعر الرأس أو تقصيره للرجل، وتقصير قدر أنملة للمرأة.',
+            verse: '',
+            visible: true
+          }
+        ]
+      },
+      checklist: [
+        { id: 'chk1', text: 'جواز سفر صالح لأكثر من 6 أشهر (Pasaporte vigente)', visible: true },
+        { id: 'chk2', text: 'تأشيرة العمرة / الحج وتصريح نسك', visible: true },
+        { id: 'chk3', text: 'ملابس الإحرام القطنية وحزام الإحرام', visible: true },
+        { id: 'chk4', text: 'حذاء مريح للمشي والطواف والسعي', visible: true },
+        { id: 'chk5', text: 'أدوية شخصية أساسية ومرطب غير معطر', visible: true },
+        { id: 'chk6', text: 'نسخة من كتيب الأدعية والأذكار', visible: true }
+      ],
+      steps: [
+        { num: '1', title: 'استخراج التأشيرة وتصريح نسك', desc: 'نتكفل بكافة الإجراءات الإدارية واستخراج تأشيرة العمرة أو الحج وتصاريح الروضة الشريفة.', visible: true },
+        { num: '2', title: 'اللقاء التكويني وحقيبة المعتمر', desc: 'ندوة تحضيرية لشرح المناسك قبل السفر مع تسليم ملابس الإحرام، حقيبة السفر، ودليل الأدعية.', visible: true },
+        { num: '3', title: 'الاستقبال والإقامة أمام الحرم', desc: 'استقبال VIP في مطار جدة أو المدينة، ونقل بحافلات حديثة أو قطار الحرمين السريع إلى الفندق.', visible: true },
+        { num: '4', title: 'أداء المناسك والمزارات التاريخية', desc: 'أداء العمرة جماعة بإشراف مرشدينا الدينيين مع تنظيم زيارات جبل أحد، مسجد قباء، وجبل النور.', visible: true }
+      ],
+      testimonials: [
+        { id: 't1', author: 'الحاج عبد الرحمن بنعلي — مدريد', text: 'ما شاء الله تنظيم فوق الممتاز مع الأستاذ ناجي الرايس! الفندق كان قريباً جداً من الحرم، والمرشد الديني لم يفارقنا لحظة. جزى الله أسفار طيبة خيراً.', visible: true },
+        { id: 't2', author: 'فاطمة الزهراء الإدريسي — مورسيا', text: 'حجزت لعائلتي عمرة رمضان من مدريد، كل شيء كان مضبوطاً من الطيران المباشر إلى التنقل بين مكة والمدينة. أنصح بأسفار طيبة بشدة.', visible: true },
+        { id: 't3', author: 'يوسف التازي — أليكانتي', text: 'خدمة راقية واهتمام خاص بكبار السن، الفريق المرافق كان متوفراً 24 ساعة في مكة والمدينة. نسأل الله أن يتقبل منا ومنكم.', visible: true }
+      ]
+    };
+
+    // Self-Healing State Loader: guarantees no empty arrays or missing fields ever cause blank rendering
+    function loadAndHealState() {
+      let saved = null;
+      try {
+        saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      } catch (e) {
+        saved = null;
+      }
+
+      if (!saved || typeof saved !== 'object') {
+        return JSON.parse(JSON.stringify(DEFAULT_DATA));
+      }
+
+      const merged = {
+        passcode: saved.passcode || DEFAULT_DATA.passcode,
+        general: { ...DEFAULT_DATA.general, ...(saved.general || {}) },
+        navItems: (Array.isArray(saved.navItems) && saved.navItems.length > 0) ? saved.navItems : JSON.parse(JSON.stringify(DEFAULT_DATA.navItems)),
+        stats: (Array.isArray(saved.stats) && saved.stats.length > 0) ? saved.stats : JSON.parse(JSON.stringify(DEFAULT_DATA.stats)),
+        cities: (Array.isArray(saved.cities) && saved.cities.length > 0) ? saved.cities : JSON.parse(JSON.stringify(DEFAULT_DATA.cities)),
+        categories: (Array.isArray(saved.categories) && saved.categories.length > 0) ? saved.categories : JSON.parse(JSON.stringify(DEFAULT_DATA.categories)),
+        packages: (Array.isArray(saved.packages) && saved.packages.length > 0) ? saved.packages : JSON.parse(JSON.stringify(DEFAULT_DATA.packages)),
+        hotels: (Array.isArray(saved.hotels) && saved.hotels.length > 0) ? saved.hotels : JSON.parse(JSON.stringify(DEFAULT_DATA.hotels)),
+        manasik: {
+          ...DEFAULT_DATA.manasik,
+          ...(saved.manasik || {}),
+          steps: (saved.manasik && Array.isArray(saved.manasik.steps) && saved.manasik.steps.length > 0)
+            ? saved.manasik.steps
+            : JSON.parse(JSON.stringify(DEFAULT_DATA.manasik.steps))
+        },
+        checklist: (Array.isArray(saved.checklist) && saved.checklist.length > 0) ? saved.checklist : JSON.parse(JSON.stringify(DEFAULT_DATA.checklist)),
+        steps: (Array.isArray(saved.steps) && saved.steps.length > 0) ? saved.steps : JSON.parse(JSON.stringify(DEFAULT_DATA.steps)),
+        testimonials: (Array.isArray(saved.testimonials) && saved.testimonials.length > 0) ? saved.testimonials : JSON.parse(JSON.stringify(DEFAULT_DATA.testimonials))
+      };
+
+      if (!merged.general.visibleLangs) {
+        merged.general.visibleLangs = { ar: true, es: true, fr: true, en: true };
+      }
+
+      return merged;
+    }
+
+    let appState = loadAndHealState();
+    let currentLang = 'ar';
+    let activePage = 'home';
+    let activeUmrahCat = 'all';
+    let activeHotelStar = 'all';
+    let logoClickCount = 0;
+    let logoClickTimer = null;
+    let currentHotelLightbox = null;
+    let currentHotelPhotoIndex = 0;
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      renderAll();
+    }
+
+    function resetAllCMSData() {
+      localStorage.removeItem(STORAGE_KEY);
+      appState = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      saveState();
+      switchAdminTab('general');
+    }
+
+    // ==================== SECRET 5-CLICK LOGO TRIGGER ====================
+    function handleLogoClick() {
+      logoClickCount++;
+      clearTimeout(logoClickTimer);
+      logoClickTimer = setTimeout(() => { logoClickCount = 0; }, 2200);
+
+      if (logoClickCount >= 5) {
+        logoClickCount = 0;
+        document.getElementById('adminPasscodeInput').value = '';
+        document.getElementById('adminLoginError').classList.add('hidden');
+        document.getElementById('adminLoginModal').classList.add('is-open');
+      } else {
+        switchPage('home');
+      }
+    }
+
+    function closeAdminLogin() {
+      document.getElementById('adminLoginModal').classList.remove('is-open');
+    }
+
+    function verifyAdminPasscode(e) {
+      e.preventDefault();
+      const entered = document.getElementById('adminPasscodeInput').value;
+      if (entered === appState.passcode) {
+        closeAdminLogin();
+        document.getElementById('adminOverlay').classList.add('is-open');
+        switchAdminTab('general');
+      } else {
+        document.getElementById('adminLoginError').classList.remove('hidden');
+      }
+    }
+
+    function closeAdminDashboard() {
+      document.getElementById('adminOverlay').classList.remove('is-open');
+    }
+
+    // ==================== MULTILINGUAL DICTIONARY (AR / ES / FR / EN) ====================
+    const translations = {
+      ar: {
+        hero_badge: 'الانطلاقة من مدريد وإسبانيا • SALIDAS DESDE MADRID',
+        hero_title: 'سجل معنا لرحلة <span class="text-goldRoyal">الحج 1448هـ</span> وعمرة رمضان 2027',
+        hero_desc: 'نتشرف بخدمتكم من إسبانيا (مورسيا، مدريد وجميع المدن) نحو البقاع المقدسة. تنظيم متكامل بإشراف الأستاذ ناجي الرايس، فنادق قريبة من الحرمين الشريفين وتأطير ديني وإداري شامل.',
+        hero_cta1: 'عروض عمرة رمضان 2027',
+        hero_cta2: 'تسجيل الحج 1448هـ / 2027',
+        flyer_card_title: 'عروض عمرة رمضان 2027 — الانطلاقة من مدريد',
+        search_type: 'نوع الرحلة / التصنيف',
+        search_city: 'مدينة الانطلاق',
+        search_hotel: 'تصنيف الفنادق',
+        opt_all_hotels: 'جميع الفنادق المعتمدة',
+        search_btn: 'بحث عن الباقات',
+        feat_pill: 'باقات الحج والعمرة 2027',
+        feat_title: 'عروض أسفار طيبة المميزة',
+        feat_sub: 'اختر نوع الغرفة لحساب السعر باليورو (€) أو تصفح البرنامج التفصيلي لكل رحلة.',
+        view_all_pkgs: 'عرض جميع الباقات المتاحة',
+        step_pill: 'خدمة متكاملة من إسبانيا',
+        step_title: 'خطوات رحلتكم المباركة معنا',
+        testi_title: 'شهادات المعتمرين والحجاج',
+        testi_sub: 'ثقة عائلاتنا هي أعظم وسام نفخر به',
+        umrah_page_title: 'باقات العمرة المتكاملة',
+        umrah_page_sub: 'اختر نوع الغرفة (رباعية، ثلاثية، ثنائية) لحساب السعر الفوري للشخص باليورو (€).',
+        filter_city_label: 'مدينة الانطلاق:',
+        hajj_page_title: 'سجل معنا لرحلة الحج 1448هـ / 2027',
+        hajj_page_sub: 'نتشرف بخدمتكم — Únete a nosotros para una experiencia de Haj única con acompañamiento completo desde España.',
+        hotels_page_title: 'الفنادق المعتمدة والخدمات',
+        hotels_page_sub: 'اضغط على أي فندق لمعاينة جميع الصور والتفاصيل والمسافة عن الحرم الشريف.',
+        book_page_title: 'الحجز المباشر والتواصل',
+        book_page_sub: 'احسب تكلفة رحلتك باليورو (€) وأرسل طلبك مباشرة عبر الواتساب إلى الأستاذ ناجي الرايس.',
+        calc_heading: 'حاسبة الحجز الفوري',
+        lbl_name: 'الاسم الكامل',
+        lbl_phone: 'رقم الهاتف / واتساب',
+        lbl_pkg: 'اختر الباقة',
+        lbl_room: 'نوع الغرفة',
+        lbl_adults: 'عدد المسافرين',
+        lbl_city: 'مدينة الانطلاق',
+        lbl_total: 'المجموع التقديري',
+        btn_send_wa: 'إرسال الحجز عبر واتساب',
+        room_quad: 'رباعية',
+        room_triple: 'ثلاثية',
+        room_double: 'ثنائية',
+        price_per_person: 'السعر للشخص',
+        btn_program: 'البرنامج',
+        btn_book_card: 'احجز الآن'
+      },
+      es: {
+        hero_badge: 'SALIDAS DESDE MADRID Y TODA ESPAÑA 🇪🇸 🇪🇺',
+        hero_title: 'Inscríbete al <span class="text-goldRoyal">Hajj 1448H / 2027</span> y Umrah Ramadán 2027',
+        hero_desc: 'Nos honra servirles desde Torre-Pacheco, Murcia y Madrid hacia los Lugares Sagrados. Organización integral dirigida por el Prof. Naji El Rais con hoteles cercanos al Haram y acompañamiento completo.',
+        hero_cta1: 'Ofertas Umrah Ramadán 2027',
+        hero_cta2: 'Registro Hajj 1448H / 2027',
+        flyer_card_title: 'Ofertas Umrah Ramadán 2027 — Salidas desde Madrid',
+        search_type: 'Tipo de Viaje / Categoría',
+        search_city: 'Ciudad de Salida',
+        search_hotel: 'Clasificación de Hoteles',
+        opt_all_hotels: 'Todos los hoteles acreditados',
+        search_btn: 'Buscar Paquetes',
+        feat_pill: 'PAQUETES HAJJ Y UMRAH 2027',
+        feat_title: 'Ofertas Destacadas de Asfar Tayba',
+        feat_sub: 'Seleccione el tipo de habitación para calcular el precio en Euros (€) o consulte el itinerario detallado.',
+        view_all_pkgs: 'Ver Todos los Paquetes',
+        step_pill: 'SERVICIO INTEGRAL DESDE ESPAÑA',
+        step_title: 'Pasos de su Viaje Bendito con Nosotros',
+        testi_title: 'Testimonios de Peregrinos',
+        testi_sub: 'La confianza de nuestras familias es nuestro mayor orgullo',
+        umrah_page_title: 'Paquetes Integrales de Umrah',
+        umrah_page_sub: 'Elija el tipo de habitación (Cuádruple, Triple, Doble) para calcular el precio por persona en Euros (€).',
+        filter_city_label: 'Ciudad de salida:',
+        hajj_page_title: 'Inscríbete al Hajj 1448H / 2027',
+        hajj_page_sub: 'Únete a nosotros para una experiencia de Haj única con acompañamiento religioso y logístico desde España.',
+        hotels_page_title: 'Hoteles Acreditados y Servicios',
+        hotels_page_sub: 'Haga clic en cualquier hotel para ver su galería de fotos completa y detalles.',
+        book_page_title: 'Reserva Directa y Contacto',
+        book_page_sub: 'Calcule el presupuesto en Euros (€) y envíe su reserva por WhatsApp al Prof. Naji El Rais.',
+        calc_heading: 'Calculadora de Reserva Instantánea',
+        lbl_name: 'Nombre Completo',
+        lbl_phone: 'Teléfono / WhatsApp',
+        lbl_pkg: 'Seleccione el Paquete',
+        lbl_room: 'Tipo de Habitación',
+        lbl_adults: 'Número de Viajeros',
+        lbl_city: 'Ciudad de Salida',
+        lbl_total: 'Total Estimado',
+        btn_send_wa: 'Enviar Reserva por WhatsApp',
+        room_quad: 'Cuádruple',
+        room_triple: 'Triple',
+        room_double: 'Doble',
+        price_per_person: 'Precio por persona',
+        btn_program: 'Programa',
+        btn_book_card: 'Reservar Ahora'
+      },
+      fr: {
+        hero_badge: 'DÉPARTS DEPUIS MADRID ET TOUTE L’ESPAGNE 🇪🇸 🇪🇺',
+        hero_title: 'Inscrivez-vous au <span class="text-goldRoyal">Hajj 1448H / 2027</span> et Omra Ramadan 2027',
+        hero_desc: 'Nous sommes honorés de vous servir depuis Torre-Pacheco, Murcie et Madrid vers les Lieux Saints. Organisation complète supervisée par M. Naji El Rais.',
+        hero_cta1: 'Offres Omra Ramadan 2027',
+        hero_cta2: 'Inscription Hajj 1448H / 2027',
+        flyer_card_title: 'Offres Omra Ramadan 2027 — Départs de Madrid',
+        search_type: 'Type de Voyage / Catégorie',
+        search_city: 'Ville de Départ',
+        search_hotel: 'Catégorie d’Hôtels',
+        opt_all_hotels: 'Tous les hôtels accrédités',
+        search_btn: 'Rechercher',
+        feat_pill: 'FORFAITS HAJJ & OMRA 2027',
+        feat_title: 'Offres Spéciales Asfar Tayba',
+        feat_sub: 'Choisissez le type de chambre pour calculer le tarif en Euros (€) ou consultez le programme.',
+        view_all_pkgs: 'Voir Tous les Forfaits',
+        step_pill: 'ACCOMPAGNEMENT DEPUIS L’ESPAGNE',
+        step_title: 'Les Étapes de Votre Voyage Béni',
+        testi_title: 'Témoignages des Pèlerins',
+        testi_sub: 'La confiance de nos familles est notre plus grande fierté',
+        umrah_page_title: 'Forfaits Omra Complets',
+        umrah_page_sub: 'Sélectionnez la chambre (Quadruple, Triple, Double) pour voir le prix immédiat en Euros (€).',
+        filter_city_label: 'Ville de départ :',
+        hajj_page_title: 'Inscription Hajj 1448H / 2027',
+        hajj_page_sub: 'Rejoignez-nous pour une expérience unique du Hajj avec encadrement complet.',
+        hotels_page_title: 'Hôtels Accrédités & Services',
+        hotels_page_sub: 'Cliquez sur un hôtel pour ouvrir la galerie photos complète et les détails.',
+        book_page_title: 'Réservation & Contact',
+        book_page_sub: 'Calculez votre tarif en Euros (€) et envoyez votre demande sur WhatsApp à M. Naji El Rais.',
+        calc_heading: 'Calculateur de Réservation',
+        lbl_name: 'Nom Complet',
+        lbl_phone: 'Téléphone / WhatsApp',
+        lbl_pkg: 'Choisir le Forfait',
+        lbl_room: 'Type de Chambre',
+        lbl_adults: 'Nombre de Voyageurs',
+        lbl_city: 'Ville de Départ',
+        lbl_total: 'Total Estimé',
+        btn_send_wa: 'Envoyer sur WhatsApp',
+        room_quad: 'Quadruple',
+        room_triple: 'Triple',
+        room_double: 'Double',
+        price_per_person: 'Prix par personne',
+        btn_program: 'Programme',
+        btn_book_card: 'Réserver'
+      },
+      en: {
+        hero_badge: 'DEPARTURES FROM MADRID & ALL SPAIN 🇪🇸 🇪🇺',
+        hero_title: 'Register for <span class="text-goldRoyal">Hajj 1448H / 2027</span> & Ramadan Umrah 2027',
+        hero_desc: 'Honored to serve you from Torre-Pacheco, Murcia & Madrid to the Holy Lands. Complete organization led by Mr. Naji El Rais with hotels near the Haram.',
+        hero_cta1: 'Ramadan Umrah 2027 Offers',
+        hero_cta2: 'Hajj 1448H / 2027 Registration',
+        flyer_card_title: 'Ramadan Umrah 2027 Offers — Departures from Madrid',
+        search_type: 'Trip Type / Category',
+        search_city: 'Departure City',
+        search_hotel: 'Hotel Rating',
+        opt_all_hotels: 'All accredited hotels',
+        search_btn: 'Search Packages',
+        feat_pill: 'HAJJ & UMRAH 2027 PACKAGES',
+        feat_title: 'Asfar Tayba Featured Offers',
+        feat_sub: 'Select room occupancy to calculate price in Euros (€) or view the detailed program.',
+        view_all_pkgs: 'View All Available Packages',
+        step_pill: 'COMPLETE SERVICE FROM SPAIN',
+        step_title: 'Steps of Your Blessed Journey With Us',
+        testi_title: 'Pilgrim Testimonials',
+        testi_sub: 'The trust of our families is our greatest pride',
+        umrah_page_title: 'Complete Umrah Packages',
+        umrah_page_sub: 'Select room type (Quad, Triple, Double) to calculate instant per-person price in Euros (€).',
+        filter_city_label: 'Departure City:',
+        hajj_page_title: 'Register for Hajj 1448H / 2027',
+        hajj_page_sub: 'Join us for a unique Hajj experience with full religious and logistical guidance.',
+        hotels_page_title: 'Accredited Hotels & Services',
+        hotels_page_sub: 'Click any hotel card to view its full photo gallery and distance to the Haram.',
+        book_page_title: 'Direct Booking & Contact',
+        book_page_sub: 'Calculate your total in Euros (€) and send your booking via WhatsApp to Mr. Naji El Rais.',
+        calc_heading: 'Instant Booking Calculator',
+        lbl_name: 'Full Name',
+        lbl_phone: 'Phone / WhatsApp',
+        lbl_pkg: 'Select Package',
+        lbl_room: 'Room Type',
+        lbl_adults: 'Number of Travelers',
+        lbl_city: 'Departure City',
+        lbl_total: 'Estimated Total',
+        btn_send_wa: 'Send Booking via WhatsApp',
+        room_quad: 'Quad',
+        room_triple: 'Triple',
+        room_double: 'Double',
+        price_per_person: 'Price per person',
+        btn_program: 'Program',
+        btn_book_card: 'Book Now'
+      }
+    };
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      document.querySelectorAll('.lang-btn').forEach(b => {
+        b.classList.remove('bg-emeraldRoyal', 'text-white');
+        b.classList.add('text-slateDark');
+      });
+      const activeBtn = document.getElementById('lang-' + lang);
+      if (activeBtn) {
+        activeBtn.classList.remove('text-slateDark');
+        activeBtn.classList.add('bg-emeraldRoyal', 'text-white');
+      }
+
+      const dict = translations[lang] || translations.ar;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+
+      renderAll();
+    }
+
+    // ==================== RENDER ALL DYNAMIC FRONTEND SECTIONS ====================
+    function renderAll() {
+      const g = appState.general;
+      const cleanWa = g.whatsapp.replace(/[^0-9]/g, '');
+      const waHref = `https://wa.me/${cleanWa}`;
+
+      // Language Switcher Visibility
+      ['ar', 'es', 'fr', 'en'].forEach(code => {
+        const btn = document.getElementById('lang-' + code);
+        if (btn) btn.style.display = (g.visibleLangs && g.visibleLangs[code] === false) ? 'none' : 'inline-block';
+      });
+
+      // Header Book Button Visibility & Text
+      const bookBtn = document.getElementById('headerBookBtn');
+      const bookBtnText = document.getElementById('headerBookBtnText');
+      if (bookBtn) {
+        bookBtn.style.display = g.showBookBtn === false ? 'none' : '';
+      }
+      if (bookBtnText) {
+        bookBtnText.innerText = currentLang === 'es' ? (g.bookBtnLabelEs || 'Reservar Ahora')
+          : currentLang === 'fr' ? (g.bookBtnLabelFr || 'Réserver')
+          : currentLang === 'en' ? (g.bookBtnLabelEn || 'Book Now')
+          : (g.bookBtnLabelAr || 'احجز الآن');
+      }
+
+      // Branding & Contact Updates
+      document.getElementById('headerBrandName').innerText = currentLang === 'ar' ? g.agencyNameAr : g.agencyNameEs;
+      document.getElementById('headerBrandSub').innerText = currentLang === 'ar' ? g.agencyNameEs : g.agencyNameAr;
+      document.getElementById('topLocationDisplay').innerText = g.address;
+      document.getElementById('topSloganDisplay').innerText = currentLang === 'ar' ? g.sloganAr : g.sloganEs;
+      document.getElementById('topEmailDisplay').innerText = g.email;
+      document.getElementById('topEmailLink').href = `mailto:${g.email}`;
+      document.getElementById('topManagerDisplay').innerText = g.managerName;
+      document.getElementById('topPhoneDisplay').innerText = g.whatsapp;
+      document.getElementById('topWaLink').href = waHref;
+
+      document.getElementById('flyerCardSlogan').innerText = currentLang === 'ar' ? g.sloganAr : g.sloganEs;
+      document.getElementById('cardManagerName').innerText = g.managerName;
+      document.getElementById('cardWaBtn').href = waHref;
+      document.getElementById('cardWaBtn').querySelector('span').innerText = g.whatsapp;
+
+      document.getElementById('contactAgencyTitle').innerText = currentLang === 'ar' ? g.agencyNameAr : g.agencyNameEs;
+      document.getElementById('contactSlogan').innerText = currentLang === 'ar' ? g.sloganAr : g.sloganEs;
+      document.getElementById('contactManager').innerText = g.managerName;
+      document.getElementById('contactAddress').innerText = g.address;
+      document.getElementById('contactPhone').innerText = g.whatsapp;
+      document.getElementById('contactEmail').innerText = g.email;
+
+      // Footer
+      document.getElementById('footerAgencyName').innerText = currentLang === 'ar' ? g.agencyNameAr : g.agencyNameEs;
+      document.getElementById('footerSlogan').innerText = currentLang === 'ar' ? g.sloganAr : g.sloganEs;
+      document.getElementById('footerDesc').innerText = g.footerDesc;
+      document.getElementById('footerLinksTitle').innerText = g.footerLinksTitle || 'روابط سريعة';
+      document.getElementById('footerContactTitle').innerText = g.footerContactTitle || 'تواصل مباشر';
+      document.getElementById('footerManager').innerText = g.managerName;
+      document.getElementById('footerAddress').innerText = g.address;
+      document.getElementById('footerEmail').innerText = g.email;
+      document.getElementById('footerPhone').innerText = g.whatsapp;
+      document.getElementById('footerWaBtn').href = waHref;
+      document.getElementById('footerCopyright').innerText = g.copyright;
+      document.getElementById('floatingWaBtn').href = waHref;
+      document.getElementById('floatingWaText').innerText = g.whatsapp;
+
+      // Custom Logo
+      const logoBox = document.getElementById('headerLogoBox');
+      if (g.logoUrl && g.logoUrl.trim() !== '') {
+        logoBox.innerHTML = `<img src="${g.logoUrl}" alt="Logo" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/100x100/064E3B/D4AF37?text=AT'" />`;
+      } else {
+        logoBox.innerHTML = `
+          <svg class="w-8 h-8 text-goldRoyal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#043927"/>
+            <path d="M3 7l9 5 9-5" stroke="#D4AF37" stroke-width="2"/>
+            <path d="M12 12v10" stroke="#D4AF37" stroke-width="1.8"/>
+          </svg>`;
+      }
+
+      renderMenus();
+      renderStats();
+      renderSteps();
+      renderTestimonials();
+      renderDropdowns();
+      renderHomeFeatured();
+      renderUmrahGrid();
+      renderHajjGrid();
+      renderHotelsGrid();
+      renderManasikAndChecklist();
+      recalculateBooking();
+    }
+
+    function renderMenus() {
+      const desktopNav = document.getElementById('desktopNav');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const footerLinksList = document.getElementById('footerQuickLinksList');
+      const visibleMenus = appState.navItems.filter(m => m.visible);
+
+      const getLabel = (m) => {
+        if (currentLang === 'es') return m.labelEs;
+        if (currentLang === 'fr') return m.labelFr;
+        if (currentLang === 'en') return m.labelEn;
+        return m.labelAr;
+      };
+
+      desktopNav.innerHTML = visibleMenus.map(m => {
+        const isActive = activePage === m.id;
+        const iconHtml = appState.general.showIcons ? `<i class="fa-solid ${m.icon} text-xs opacity-80"></i> ` : '';
+        return `<button onclick="switchPage('${m.id}')" class="px-3.5 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1.5 ${isActive ? 'bg-emeraldRoyal text-white shadow' : 'text-slateDark hover:bg-emeraldRoyal/10'}">${iconHtml}<span>${getLabel(m)}</span></button>`;
+      }).join('');
+
+      mobileMenu.innerHTML = visibleMenus.map(m => {
+        const isActive = activePage === m.id;
+        const iconHtml = appState.general.showIcons ? `<i class="fa-solid ${m.icon} w-5"></i> ` : '';
+        return `<button onclick="switchPage('${m.id}')" class="block w-full text-start px-4 py-2.5 rounded-xl font-bold ${isActive ? 'text-emeraldRoyal bg-emeraldRoyal/10' : 'text-slateDark hover:bg-gray-100'}">${iconHtml}${getLabel(m)}</button>`;
+      }).join('');
+
+      // Render Footer Quick Links
+      const footerItems = appState.navItems.filter(m => m.visible && m.inFooter !== false && m.id !== 'home');
+      footerLinksList.innerHTML = footerItems.map(m => `
+        <li>
+          <button onclick="switchPage('${m.id}')" class="hover:text-goldRoyal transition flex items-center gap-2">
+            <i class="fa-solid fa-angle-left text-goldRoyal text-xs rtl:rotate-0 ltr:rotate-180"></i>
+            <span>${getLabel(m)}</span>
+          </button>
+        </li>
+      `).join('');
+    }
+
+    function renderManasikAndChecklist() {
+      const mData = appState.manasik || DEFAULT_DATA.manasik;
+      document.getElementById('guideMainTitle').innerText = mData.mainTitle;
+      document.getElementById('guideMainSub').innerText = mData.mainSub;
+      document.getElementById('guideStepsHeading').innerText = mData.stepsHeading;
+      document.getElementById('checklistHeading').innerText = mData.checklistHeading;
+
+      const stepsContainer = document.getElementById('manasikStepsContainer');
+      const visibleManasik = (mData.steps || []).filter(s => s.visible !== false);
+
+      stepsContainer.innerHTML = visibleManasik.map((step, i) => `
+        <div class="${i < visibleManasik.length - 1 ? 'border-b border-gray-100 pb-4' : ''}">
+          <span class="${i === visibleManasik.length - 1 ? 'bg-goldDark' : 'bg-emeraldRoyal'} text-white text-xs font-extrabold px-3 py-1 rounded-full">${step.num || (i + 1)}</span>
+          <h4 class="text-lg font-black text-slateDark mt-2">${step.title}</h4>
+          <p class="text-sm text-gray-600 mt-1 leading-relaxed">${step.desc}</p>
+          ${step.verse ? `<strong class="font-spiritual text-xl text-emeraldRoyal block mt-2 bg-ivoryBg p-3 rounded-xl border border-goldRoyal/30">${step.verse}</strong>` : ''}
+        </div>
+      `).join('');
+
+      // Render Checklist
+      const checklistContainer = document.getElementById('checklistItems');
+      const visibleChecklist = (appState.checklist || []).filter(c => c.visible !== false);
+      checklistContainer.innerHTML = visibleChecklist.map(item => `
+        <label class="flex items-center gap-3 p-3 rounded-xl bg-ivoryBg hover:bg-emeraldRoyal/5 cursor-pointer border border-gray-100 transition">
+          <input type="checkbox" onchange="updateChecklist()" class="chk-item w-4 h-4 accent-emeraldRoyal rounded" />
+          <span class="text-slateDark text-xs sm:text-sm">${item.text}</span>
+        </label>
+      `).join('');
+      updateChecklist();
+    }
+
+    function updateChecklist() {
+      const all = document.querySelectorAll('.chk-item').length;
+      const done = document.querySelectorAll('.chk-item:checked').length;
+      const pct = all > 0 ? Math.round((done / all) * 100) : 0;
+      document.getElementById('checklistPercent').innerText = pct + '%';
+      document.getElementById('checklistBar').style.width = pct + '%';
+    }
+
+    function renderStats() {
+      const grid = document.getElementById('statsGrid');
+      const visibleStats = appState.stats.filter(s => s.visible);
+      document.getElementById('statsStripSection').style.display = visibleStats.length ? 'block' : 'none';
+
+      grid.innerHTML = visibleStats.map(s => {
+        const lbl = currentLang === 'es' ? s.labelEs : (currentLang === 'fr' ? s.labelFr : (currentLang === 'en' ? s.labelEn : s.labelAr));
+        return `
+          <div class="p-4 rounded-2xl bg-ivoryBg border border-goldRoyal/25 shadow-sm">
+            <div class="text-3xl font-black text-emeraldRoyal mb-1">${s.value}</div>
+            <div class="text-xs sm:text-sm font-bold text-gray-600">${lbl}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderSteps() {
+      const grid = document.getElementById('stepsGrid');
+      const visibleSteps = appState.steps.filter(s => s.visible);
+      document.getElementById('stepsSection').style.display = visibleSteps.length ? 'block' : 'none';
+
+      grid.innerHTML = visibleSteps.map(st => `
+        <div class="bg-white/10 backdrop-blur-md border border-goldRoyal/30 p-6 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl gold-gradient text-emeraldDeep font-black text-xl flex items-center justify-center mb-4">${st.num}</div>
+          <h4 class="font-extrabold text-lg text-goldLight mb-2">${st.title}</h4>
+          <p class="text-sm text-emerald-100 leading-relaxed">${st.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderTestimonials() {
+      const grid = document.getElementById('testimonialsGrid');
+      const visibleTestis = appState.testimonials.filter(t => t.visible);
+      document.getElementById('testimonialsSection').style.display = visibleTestis.length ? 'block' : 'none';
+
+      grid.innerHTML = visibleTestis.map(t => `
+        <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+          <div class="text-goldRoyal text-sm mb-3">★★★★★</div>
+          <p class="text-gray-700 text-sm leading-relaxed mb-4">"${t.text}"</p>
+          <div class="font-extrabold text-emeraldRoyal text-sm">${t.author}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderDropdowns() {
+      const visibleCities = appState.cities.filter(c => c.visible);
+      const visibleCats = appState.categories.filter(c => c.visible);
+      const visiblePkgs = appState.packages.filter(p => p.visible);
+
+      const cityOptions = visibleCities.map(c => `<option value="${c.nameAr}">${currentLang === 'ar' ? c.nameAr : c.nameEs}</option>`).join('');
+      
+      document.getElementById('quickCity').innerHTML = `<option value="all">جميع مدن الانطلاق</option>` + cityOptions;
+      document.getElementById('umrahCityFilter').innerHTML = `<option value="all">جميع المدن</option>` + cityOptions;
+      document.getElementById('bookCity').innerHTML = cityOptions;
+
+      document.getElementById('quickType').innerHTML = `<option value="all">جميع الباقات (عمرة وحج)</option>` +
+        visibleCats.map(c => `<option value="${c.id}">${currentLang === 'ar' ? c.nameAr : c.nameEs}</option>`).join('');
+
+      document.getElementById('umrahCategoryTabs').innerHTML =
+        `<button onclick="filterUmrah('all')" class="px-4 py-2 rounded-xl text-xs font-extrabold ${activeUmrahCat === 'all' ? 'bg-emeraldRoyal text-white shadow' : 'bg-ivoryBg text-slateDark'}">الكل</button>` +
+        visibleCats.filter(c => c.id !== 'hajj').map(c => `
+          <button onclick="filterUmrah('${c.id}')" class="px-4 py-2 rounded-xl text-xs font-extrabold ${activeUmrahCat === c.id ? 'bg-emeraldRoyal text-white shadow' : 'bg-ivoryBg text-slateDark'}">${currentLang === 'ar' ? c.nameAr : c.nameEs}</button>
+        `).join('');
+
+      const bookPkgSel = document.getElementById('bookPackage');
+      const prevVal = bookPkgSel.value;
+      bookPkgSel.innerHTML = visiblePkgs.map(p => `<option value="${p.id}">${p.title} (${p.priceQuad} €)</option>`).join('');
+      if (prevVal && visiblePkgs.some(p => p.id === prevVal)) bookPkgSel.value = prevVal;
+    }
+
+    function buildPackageCardHTML(pkg) {
+      const dict = translations[currentLang] || translations.ar;
+      const coverImg = (pkg.images && pkg.images.length > 0) ? pkg.images[0] : 'https://placehold.co/800x500/064E3B/D4AF37?text=Asfar+Tayba';
+      const photoCount = pkg.images ? pkg.images.length : 1;
+
+      return `
+        <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-2xl transition flex flex-col">
+          <div class="relative h-52 overflow-hidden cursor-pointer" onclick="openItinerary('${pkg.id}')">
+            <img src="${coverImg}" alt="${pkg.title}" onerror="this.src='https://placehold.co/800x500/064E3B/D4AF37?text=Asfar+Tayba'" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 right-3 gold-gradient text-emeraldDeep text-xs font-black px-3.5 py-1 rounded-full shadow">${pkg.badge}</span>
+            <span class="absolute bottom-3 left-3 bg-emeraldDeep/90 text-white text-xs font-bold px-3 py-1 rounded-lg">${pkg.duration}</span>
+            ${photoCount > 1 ? `<span class="absolute bottom-3 right-3 bg-black/70 text-white text-[11px] font-bold px-2.5 py-1 rounded-lg"><i class="fa-solid fa-images text-goldRoyal"></i> ${photoCount}</span>` : ''}
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h4 class="text-lg font-black text-slateDark mb-2.5">${pkg.title}</h4>
+              <div class="space-y-1.5 text-xs font-semibold text-gray-600 mb-4">
+                <div class="flex items-center gap-2"><i class="fa-solid fa-plane-departure text-emeraldRoyal w-4"></i> <span>${pkg.departureCity} • ${pkg.dates}</span></div>
+                <div class="flex items-center gap-2"><i class="fa-solid fa-kaaba text-emeraldRoyal w-4"></i> <span>${pkg.makkahHotel}</span></div>
+                <div class="flex items-center gap-2"><i class="fa-solid fa-mosque text-goldDark w-4"></i> <span>${pkg.madinahHotel}</span></div>
+              </div>
+
+              <div class="bg-ivoryBg p-3 rounded-2xl border border-goldRoyal/30 mb-4">
+                <div class="grid grid-cols-3 gap-1.5">
+                  <button onclick="updateCardPrice('${pkg.id}', ${pkg.priceQuad}, this)" class="room-btn-${pkg.id} py-1.5 rounded-lg text-xs font-black bg-emeraldRoyal text-white">${dict.room_quad}</button>
+                  <button onclick="updateCardPrice('${pkg.id}', ${pkg.priceTriple}, this)" class="room-btn-${pkg.id} py-1.5 rounded-lg text-xs font-bold bg-white text-slateDark border border-gray-200">${dict.room_triple}</button>
+                  <button onclick="updateCardPrice('${pkg.id}', ${pkg.priceDouble}, this)" class="room-btn-${pkg.id} py-1.5 rounded-lg text-xs font-bold bg-white text-slateDark border border-gray-200">${dict.room_double}</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
+              <div>
+                <span class="text-[11px] text-gray-500 block font-bold">${dict.price_per_person}</span>
+                <span id="price-${pkg.id}" class="text-2xl font-black text-emeraldRoyal">${Number(pkg.priceQuad).toLocaleString()} €</span>
+              </div>
+              <div class="flex gap-2">
+                <button onclick="openItinerary('${pkg.id}')" class="px-3.5 py-2.5 rounded-xl border border-emeraldRoyal text-emeraldRoyal hover:bg-emeraldRoyal/10 text-xs font-extrabold transition">
+                  ${dict.btn_program}
+                </button>
+                <button onclick="bookSpecificPackage('${pkg.id}')" class="px-4 py-2.5 rounded-xl gold-gradient text-emeraldDeep text-xs font-black shadow hover:opacity-95 transition">
+                  ${dict.btn_book_card}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function updateCardPrice(pkgId, newPrice, btnEl) {
+      document.getElementById('price-' + pkgId).innerText = Number(newPrice).toLocaleString() + ' €';
+      document.querySelectorAll('.room-btn-' + pkgId).forEach(b => {
+        b.classList.remove('bg-emeraldRoyal', 'text-white');
+        b.classList.add('bg-white', 'text-slateDark', 'border', 'border-gray-200');
+      });
+      btnEl.classList.remove('bg-white', 'text-slateDark', 'border', 'border-gray-200');
+      btnEl.classList.add('bg-emeraldRoyal', 'text-white');
+    }
+
+    function renderHomeFeatured() {
+      const visiblePkgs = appState.packages.filter(p => p.visible);
+      document.getElementById('homeFeaturedPackages').innerHTML = visiblePkgs.slice(0, 6).map(buildPackageCardHTML).join('');
+    }
+
+    function filterUmrah(cat) {
+      activeUmrahCat = cat;
+      renderDropdowns();
+      renderUmrahGrid();
+    }
+
+    function renderUmrahGrid() {
+      const cityFilter = document.getElementById('umrahCityFilter').value;
+      const list = appState.packages.filter(p => {
+        if (!p.visible || p.category === 'hajj') return false;
+        if (activeUmrahCat !== 'all' && p.category !== activeUmrahCat) return false;
+        if (cityFilter !== 'all' && p.departureCity !== cityFilter) return false;
+        return true;
+      });
+      document.getElementById('umrahPackagesGrid').innerHTML = list.length
+        ? list.map(buildPackageCardHTML).join('')
+        : `<div class="col-span-full text-center py-12 text-gray-500 font-bold">لا توجد باقات مطابقة لهذا الفلتر حالياً.</div>`;
+    }
+
+    function renderHajjGrid() {
+      const list = appState.packages.filter(p => p.visible && p.category === 'hajj');
+      document.getElementById('hajjPackagesGrid').innerHTML = list.map(buildPackageCardHTML).join('');
+    }
+
+    function filterHotels(star) {
+      activeHotelStar = star;
+      document.querySelectorAll('.htab').forEach(b => {
+        b.classList.remove('bg-emeraldRoyal', 'text-white');
+        b.classList.add('bg-ivoryBg', 'text-slateDark');
+      });
+      const btn = document.getElementById('htab-' + star);
+      if (btn) {
+        btn.classList.remove('bg-ivoryBg', 'text-slateDark');
+        btn.classList.add('bg-emeraldRoyal', 'text-white');
+      }
+      renderHotelsGrid();
+    }
+
+    // Interactive Hotel Cards (Clicking opens full photo gallery & details lightbox)
+    function renderHotelsGrid() {
+      const cityVal = document.getElementById('hotelCityFilter').value;
+      const list = appState.hotels.filter(h => {
+        if (!h.visible) return false;
+        if (activeHotelStar !== 'all' && h.stars !== activeHotelStar) return false;
+        if (cityVal !== 'all' && h.city !== cityVal) return false;
+        return true;
+      });
+
+      document.getElementById('hotelsGrid').innerHTML = list.map(h => {
+        const imgs = (h.images && h.images.length) ? h.images : ['https://placehold.co/800x500/064E3B/FFFFFF?text=Hotel'];
+        return `
+          <div onclick="openHotelLightbox('${h.id}')" class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-2xl hover:-translate-y-1 transition cursor-pointer group">
+            <div class="relative h-56 overflow-hidden">
+              <img src="${imgs[0]}" alt="${h.name}" onerror="this.src='https://placehold.co/800x500/064E3B/FFFFFF?text=Hotel'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 right-3 bg-emeraldRoyal text-goldRoyal text-xs font-black px-3 py-1 rounded-full shadow">${h.distance}</span>
+              <span class="absolute bottom-3 left-3 bg-black/70 text-white text-xs font-bold px-3 py-1.5 rounded-xl flex items-center gap-1.5">
+                <i class="fa-solid fa-images text-goldRoyal"></i> ${imgs.length} صور • اضغط للمعاينة
+              </span>
+            </div>
+            <div class="p-6">
+              <div class="text-goldRoyal text-xs font-black mb-1">${'★'.repeat(Number(h.stars))} • ${h.city === 'makkah' ? 'مكة المكرمة' : 'المدينة المنورة'}</div>
+              <h4 class="text-lg font-black text-slateDark mb-2 group-hover:text-emeraldRoyal transition">${h.name}</h4>
+              <p class="text-sm text-gray-600 leading-relaxed">${h.description}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==================== INTERACTIVE HOTEL LIGHTBOX GALLERY ====================
+    function openHotelLightbox(hotelId) {
+      const hotel = appState.hotels.find(h => h.id === hotelId);
+      if (!hotel) return;
+      currentHotelLightbox = hotel;
+      currentHotelPhotoIndex = 0;
+      renderHotelLightboxContent();
+      document.getElementById('hotelModal').classList.add('is-open');
+    }
+
+    function changeHotelPhoto(step) {
+      if (!currentHotelLightbox || !currentHotelLightbox.images.length) return;
+      const len = currentHotelLightbox.images.length;
+      currentHotelPhotoIndex = (currentHotelPhotoIndex + step + len) % len;
+      renderHotelLightboxContent();
+    }
+
+    function setHotelPhoto(idx) {
+      currentHotelPhotoIndex = idx;
+      renderHotelLightboxContent();
+    }
+
+    function renderHotelLightboxContent() {
+      const h = currentHotelLightbox;
+      const imgs = (h.images && h.images.length) ? h.images : ['https://placehold.co/900x600/064E3B/D4AF37?text=Asfar+Tayba+Hotel'];
+      const activeImg = imgs[currentHotelPhotoIndex] || imgs[0];
+      const features = h.features || ['إقامة فاخرة', 'قريب من الحرم الشريف', 'خدمة 24/7'];
+
+      document.getElementById('hotelModalContent').innerHTML = `
+        <div class="relative rounded-2xl overflow-hidden bg-slate-900 mb-4 h-64 sm:h-80">
+          <img src="${activeImg}" alt="${h.name}" onerror="this.src='https://placehold.co/900x600/064E3B/D4AF37?text=Hotel'" class="w-full h-full object-cover" />
+          ${imgs.length > 1 ? `
+            <button onclick="changeHotelPhoto(-1)" class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white w-10 h-10 rounded-full flex items-center justify-center font-black">❮</button>
+            <button onclick="changeHotelPhoto(1)" class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white w-10 h-10 rounded-full flex items-center justify-center font-black">❯</button>
+          ` : ''}
+          <span class="absolute bottom-3 right-3 bg-emeraldRoyal text-goldRoyal text-xs font-black px-3.5 py-1.5 rounded-full shadow">${h.distance}</span>
+        </div>
+
+        ${imgs.length > 1 ? `
+          <div class="flex gap-2 overflow-x-auto pb-2 mb-4">
+            ${imgs.map((src, i) => `
+              <img src="${src}" onclick="setHotelPhoto(${i})" class="w-20 h-14 object-cover rounded-xl cursor-pointer border-2 transition ${i === currentHotelPhotoIndex ? 'border-goldRoyal scale-105' : 'border-transparent opacity-65'}" />
+            `).join('')}
+          </div>
+        ` : ''}
+
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="text-goldRoyal font-black text-sm">${'★'.repeat(Number(h.stars))}</span>
+          <span class="bg-ivoryBg text-emeraldRoyal text-xs font-extrabold px-3 py-1 rounded-full border border-goldRoyal/30">${h.city === 'makkah' ? 'مكة المكرمة' : 'المدينة المنورة'}</span>
+        </div>
+        <h3 class="text-2xl font-black text-emeraldRoyal mb-2">${h.name}</h3>
+        <p class="text-sm text-gray-700 leading-relaxed mb-4">${h.description}</p>
+
+        <div class="flex flex-wrap gap-2 mb-6">
+          ${features.map(f => `<span class="bg-ivoryBg text-slateDark text-xs font-bold px-3 py-1.5 rounded-xl border border-gray-200"><i class="fa-solid fa-check text-emeraldRoyal"></i> ${f}</span>`).join('')}
+        </div>
+
+        <button onclick="closeHotelModal(); switchPage('booking');" class="w-full gold-gradient text-emeraldDeep font-black py-3.5 rounded-2xl shadow-lg hover:opacity-95 transition">
+          احجز باقة تشمل هذا الفندق الآن
+        </button>
+      `;
+    }
+
+    function closeHotelModal() {
+      document.getElementById('hotelModal').classList.remove('is-open');
+    }
+
+    function applyQuickSearch() {
+      const type = document.getElementById('quickType').value;
+      if (type === 'hajj') {
+        switchPage('hajj');
+      } else {
+        switchPage('umrah');
+        filterUmrah(type);
+      }
+    }
+
+    // Package Program & Multi-Image Gallery Modal
+    function openItinerary(pkgId) {
+      const pkg = appState.packages.find(p => p.id === pkgId);
+      if (!pkg) return;
+      const imagesHtml = (pkg.images || []).map(src => `
+        <img src="${src}" onerror="this.src='https://placehold.co/600x400/064E3B/D4AF37?text=Asfar+Tayba'" class="w-full h-44 object-cover rounded-2xl border border-gray-200" />
+      `).join('');
+
+      document.getElementById('modalContent').innerHTML = `
+        <span class="gold-gradient text-emeraldDeep text-xs font-black px-3 py-1 rounded-full">${pkg.badge}</span>
+        <h3 class="text-2xl font-black text-emeraldRoyal mt-3 mb-2">${pkg.title}</h3>
+        <p class="text-xs font-bold text-gray-500 mb-4">${pkg.departureCity} • ${pkg.dates}</p>
+        ${imagesHtml ? `<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">${imagesHtml}</div>` : ''}
+        <p class="text-sm text-gray-700 leading-relaxed mb-4">${pkg.description}</p>
+        <div class="bg-ivoryBg p-4 rounded-2xl border border-goldRoyal/30 mb-5 grid grid-cols-3 text-center text-xs font-black">
+          <div><span class="text-gray-500 block">رباعية</span><span class="text-emeraldRoyal text-base">${pkg.priceQuad} €</span></div>
+          <div><span class="text-gray-500 block">ثلاثية</span><span class="text-emeraldRoyal text-base">${pkg.priceTriple} €</span></div>
+          <div><span class="text-gray-500 block">ثنائية</span><span class="text-emeraldRoyal text-base">${pkg.priceDouble} €</span></div>
+        </div>
+        <h4 class="font-extrabold text-slateDark mb-2">تفاصيل البرنامج:</h4>
+        <ul class="space-y-2 text-sm text-gray-700 mb-6">
+          ${(pkg.itinerary || []).map(item => `<li class="flex items-start gap-2"><i class="fa-solid fa-star text-goldRoyal mt-1"></i><span>${item}</span></li>`).join('')}
+        </ul>
+        <button onclick="closeModal(); bookSpecificPackage('${pkg.id}')" class="w-full emerald-gradient text-white font-black py-3.5 rounded-2xl shadow-lg">
+          احجز هذه الباقة الآن
+        </button>
+      `;
+      document.getElementById('itineraryModal').classList.add('is-open');
+    }
+
+    function closeModal() {
+      document.getElementById('itineraryModal').classList.remove('is-open');
+    }
+
+    // Navigation & Booking Calculator
+    function switchPage(pageId) {
+      activePage = pageId;
+      document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
+      const target = document.getElementById('view-' + pageId);
+      if (target) target.classList.add('active');
+      document.getElementById('mobileMenu').classList.add('hidden');
+      renderMenus();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function bookSpecificPackage(pkgId) {
+      switchPage('booking');
+      document.getElementById('bookPackage').value = pkgId;
+      recalculateBooking();
+    }
+
+    function recalculateBooking() {
+      const pkgId = document.getElementById('bookPackage').value;
+      const pkg = appState.packages.find(p => p.id === pkgId);
+      if (!pkg) return;
+      const room = document.getElementById('bookRoom').value;
+      const adults = Math.max(1, Number(document.getElementById('bookAdults').value));
+      let unitPrice = Number(pkg.priceQuad);
+      if (room === 'triple') unitPrice = Number(pkg.priceTriple);
+      if (room === 'double') unitPrice = Number(pkg.priceDouble);
+      document.getElementById('totalPriceDisplay').innerText = (unitPrice * adults).toLocaleString() + ' €';
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('bookName').value;
+      const phone = document.getElementById('bookPhone').value;
+      const pkgId = document.getElementById('bookPackage').value;
+      const pkg = appState.packages.find(p => p.id === pkgId);
+      const room = document.getElementById('bookRoom').selectedOptions[0].text;
+      const adults = document.getElementById('bookAdults').value;
+      const city = document.getElementById('bookCity').value;
+      const total = document.getElementById('totalPriceDisplay').innerText;
+      const cleanWa = appState.general.whatsapp.replace(/[^0-9]/g, '');
+
+      const text = `السلام عليكم ${appState.general.agencyNameAr} (${appState.general.managerName})، أرغب في حجز:\n` +
+        `• الاسم: ${name}\n• الهاتف: ${phone}\n• الباقة: ${pkg ? pkg.title : ''}\n` +
+        `• الغرفة: ${room}\n• عدد المسافرين: ${adults}\n• مدينة الانطلاق: ${city}\n• المجموع التقديري: ${total}`;
+
+      window.open(`https://wa.me/${cleanWa}?text=${encodeURIComponent(text)}`, '_blank');
+    }
+
+    // ==================== COMPLETE 7-TAB ADMIN CMS DASHBOARD ====================
+    function switchAdminTab(tab) {
+      document.querySelectorAll('.atab').forEach(b => {
+        b.classList.remove('bg-emeraldRoyal', 'text-white');
+        b.classList.add('bg-white', 'text-slateDark', 'border');
+      });
+      const activeBtn = document.getElementById('atab-' + tab);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-white', 'text-slateDark', 'border');
+        activeBtn.classList.add('bg-emeraldRoyal', 'text-white');
+      }
+
+      const container = document.getElementById('adminBodyContainer');
+
+      // TAB 1: GENERAL, BRANDING, LANGUAGES, BUTTONS, FOOTER & MENUS
+      if (tab === 'general') {
+        const g = appState.general;
+        container.innerHTML = `
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">تعديل الهوية والتواصل والفوتر</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+              <div><label class="font-bold block mb-1">اسم الوكالة (عربي)</label><input id="cms_name_ar" value="${g.agencyNameAr}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">اسم الوكالة (Español / English)</label><input id="cms_name_es" value="${g.agencyNameEs}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">الشعار اللفظي (عربي)</label><input id="cms_slogan_ar" value="${g.sloganAr}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">الشعار اللفظي (Español)</label><input id="cms_slogan_es" value="${g.sloganEs}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">اسم المسؤول</label><input id="cms_manager" value="${g.managerName}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">رقم الواتساب</label><input id="cms_wa" dir="ltr" value="${g.whatsapp}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">البريد الإلكتروني</label><input id="cms_email" dir="ltr" value="${g.email}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">العنوان (المقر)</label><input id="cms_addr" value="${g.address}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">رابط الشعار (Logo URL)</label><input id="cms_logo_url" dir="ltr" value="${g.logoUrl}" placeholder="https://..." class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">رفع ملف شعار جديد (من الجهاز)</label><input type="file" accept="image/*" onchange="uploadLogoFile(event)" class="w-full border rounded-xl p-2 text-xs" /></div>
+              <div><label class="font-bold block mb-1">عنوان الروابط السريعة بالفوتر</label><input id="cms_flinks_title" value="${g.footerLinksTitle || 'روابط سريعة'}" class="w-full border rounded-xl p-2.5" /></div>
+              <div><label class="font-bold block mb-1">عنوان التواصل بالفوتر</label><input id="cms_fcontact_title" value="${g.footerContactTitle || 'تواصل مباشر'}" class="w-full border rounded-xl p-2.5" /></div>
+              <div class="md:col-span-2"><label class="font-bold block mb-1">وصف الوكالة في الفوتر</label><input id="cms_fdesc" value="${g.footerDesc}" class="w-full border rounded-xl p-2.5" /></div>
+              <div class="md:col-span-2"><label class="font-bold block mb-1">نص حقوق النشر (Copyright)</label><input id="cms_copy" value="${g.copyright}" class="w-full border rounded-xl p-2.5" /></div>
+            </div>
+            <button onclick="saveGeneralSettings()" class="emerald-gradient text-white font-black px-6 py-3 rounded-xl shadow">حفظ التعديلات العامة ✓</button>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">التحكم في اللغات (عربي / ES / FR / EN) وزر "احجز الآن"</h4>
+            <div class="flex flex-wrap gap-4 items-center text-xs font-black">
+              ${['ar', 'es', 'fr', 'en'].map(code => `
+                <label class="flex items-center gap-1.5 bg-ivoryBg px-3 py-2 rounded-xl border cursor-pointer">
+                  <input type="checkbox" ${g.visibleLangs[code] !== false ? 'checked' : ''} onchange="appState.general.visibleLangs['${code}'] = this.checked; saveState();" />
+                  <span>إظهار لغة (${code.toUpperCase()})</span>
+                </label>
+              `).join('')}
+              <label class="flex items-center gap-1.5 bg-goldLight/40 px-3 py-2 rounded-xl border border-goldRoyal cursor-pointer">
+                <input type="checkbox" ${g.showBookBtn !== false ? 'checked' : ''} onchange="appState.general.showBookBtn = this.checked; saveState();" />
+                <span>إظهار زر "احجز الآن" العلوي</span>
+              </label>
+              <input value="${g.bookBtnLabelAr || 'احجز الآن'}" onchange="appState.general.bookBtnLabelAr = this.value; saveState();" class="border rounded-xl p-2 w-36" placeholder="نص زر احجز الآن" />
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <div class="flex justify-between items-center border-b pb-2">
+              <h4 class="font-black text-emeraldRoyal text-lg">إظهار وإخفاء القوائم العلوية وروابط الفوتر والأيقونات</h4>
+              <label class="flex items-center gap-2 text-xs font-black bg-ivoryBg px-3 py-1.5 rounded-xl border">
+                <input type="checkbox" ${g.showIcons ? 'checked' : ''} onchange="appState.general.showIcons = this.checked; saveState();" /> إظهار الأيقونات
+              </label>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+              ${appState.navItems.map((m, idx) => `
+                <div class="p-3 rounded-xl border bg-ivoryBg space-y-2">
+                  <input value="${m.labelAr}" onchange="appState.navItems[${idx}].labelAr = this.value; saveState();" class="font-bold text-xs bg-white border rounded-lg px-2 py-1.5 w-full" />
+                  <div class="flex justify-between text-xs font-extrabold">
+                    <label class="flex items-center gap-1 cursor-pointer"><input type="checkbox" ${m.visible ? 'checked' : ''} onchange="appState.navItems[${idx}].visible = this.checked; saveState();" /> القائمة العلوية</label>
+                    <label class="flex items-center gap-1 cursor-pointer"><input type="checkbox" ${m.inFooter !== false ? 'checked' : ''} onchange="appState.navItems[${idx}].inFooter = this.checked; saveState();" /> الفوتر</label>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      // TAB 2: PACKAGES & OFFERS
+      if (tab === 'packages') {
+        container.innerHTML = `
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">+ إضافة باقة جديدة (حج أو عمرة)</h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs font-bold">
+              <input id="np_title" placeholder="عنوان الباقة (مثال: عمرة رمضان 2027)" class="border rounded-xl p-2.5" />
+              <select id="np_cat" class="border rounded-xl p-2.5">
+                ${appState.categories.map(c => `<option value="${c.id}">${c.nameAr}</option>`).join('')}
+              </select>
+              <input id="np_badge" placeholder="الشارة (مثال: 15 يوماً • من مدريد)" class="border rounded-xl p-2.5" />
+              <select id="np_city" class="border rounded-xl p-2.5">
+                ${appState.cities.map(c => `<option value="${c.nameAr}">${c.nameAr}</option>`).join('')}
+              </select>
+              <input id="np_dates" placeholder="التواريخ (الانطلاقة والعودة)" class="border rounded-xl p-2.5" />
+              <input id="np_dur" placeholder="المدة (مثال: 15 يوماً)" class="border rounded-xl p-2.5" />
+              <input id="np_makkah" placeholder="فندق مكة والمسافة" class="border rounded-xl p-2.5" />
+              <input id="np_madinah" placeholder="فندق المدينة والمسافة" class="border rounded-xl p-2.5" />
+              <div class="grid grid-cols-3 gap-1">
+                <input id="np_p4" type="number" placeholder="رباعية €" class="border rounded-xl p-2" />
+                <input id="np_p3" type="number" placeholder="ثلاثية €" class="border rounded-xl p-2" />
+                <input id="np_p2" type="number" placeholder="ثنائية €" class="border rounded-xl p-2" />
+              </div>
+              <input id="np_imgs" placeholder="روابط صور متعددة (افصل بينها بفاصلة , )" class="md:col-span-2 border rounded-xl p-2.5" dir="ltr" />
+              <input type="file" accept="image/*" multiple id="np_files" class="border rounded-xl p-2" />
+              <textarea id="np_desc" placeholder="وصف الباقة والبرنامج..." class="md:col-span-3 border rounded-xl p-2.5" rows="2"></textarea>
+            </div>
+            <button onclick="addNewPackage()" class="gold-gradient text-emeraldDeep font-black px-6 py-2.5 rounded-xl shadow">+ إضافة الباقة للموقع</button>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg">تعديل أو إخفاء أو حذف الباقات الحالية (${appState.packages.length})</h4>
+            ${appState.packages.map((p, idx) => `
+              <div class="bg-white p-5 rounded-2xl shadow-sm border space-y-3">
+                <div class="flex flex-wrap justify-between items-center gap-2 border-b pb-2">
+                  <span class="font-black text-emeraldRoyal">${p.title}</span>
+                  <div class="flex items-center gap-3 text-xs font-bold">
+                    <label class="flex items-center gap-1 cursor-pointer bg-ivoryBg px-3 py-1.5 rounded-lg border">
+                      <input type="checkbox" ${p.visible ? 'checked' : ''} onchange="appState.packages[${idx}].visible = this.checked; saveState();" /> إظهار في الموقع
+                    </label>
+                    <button onclick="appState.packages.splice(${idx}, 1); saveState(); switchAdminTab('packages');" class="bg-red-100 text-red-700 px-3 py-1.5 rounded-lg">حذف</button>
+                  </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-3 text-xs font-bold">
+                  <div><label>العنوان</label><input value="${p.title}" onchange="appState.packages[${idx}].title = this.value; saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div><label>التواريخ</label><input value="${p.dates}" onchange="appState.packages[${idx}].dates = this.value; saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div><label>مدينة الانطلاق</label><input value="${p.departureCity}" onchange="appState.packages[${idx}].departureCity = this.value; saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div><label>المدة</label><input value="${p.duration}" onchange="appState.packages[${idx}].duration = this.value; saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div><label>سعر رباعية (€)</label><input type="number" value="${p.priceQuad}" onchange="appState.packages[${idx}].priceQuad = Number(this.value); saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div><label>سعر ثلاثية (€)</label><input type="number" value="${p.priceTriple}" onchange="appState.packages[${idx}].priceTriple = Number(this.value); saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div><label>سعر ثنائية (€)</label><input type="number" value="${p.priceDouble}" onchange="appState.packages[${idx}].priceDouble = Number(this.value); saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div><label>فندق مكة</label><input value="${p.makkahHotel}" onchange="appState.packages[${idx}].makkahHotel = this.value; saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div class="md:col-span-4"><label>الوصف</label><input value="${p.description}" onchange="appState.packages[${idx}].description = this.value; saveState();" class="w-full border rounded-lg p-2 mt-1" /></div>
+                  <div class="md:col-span-4">
+                    <label>صور الباقة (${(p.images || []).length} صور) — رفع صور إضافية:</label>
+                    <div class="flex flex-wrap gap-2 mt-1.5 items-center">
+                      ${(p.images || []).map((img, iIdx) => `
+                        <div class="relative w-16 h-12 rounded-lg overflow-hidden border">
+                          <img src="${img}" class="w-full h-full object-cover" />
+                          <button onclick="appState.packages[${idx}].images.splice(${iIdx}, 1); saveState(); switchAdminTab('packages');" class="absolute top-0 right-0 bg-red-600 text-white text-[10px] px-1">✕</button>
+                        </div>
+                      `).join('')}
+                      <input type="file" accept="image/*" multiple onchange="addImagesToPackage(event, ${idx})" class="text-xs border rounded-lg p-1.5" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      // TAB 3: CITIES & CATEGORIES
+      if (tab === 'cities') {
+        container.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+              <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">إدارة مدن الانطلاق (مدريد، مورسيا...)</h4>
+              <div class="flex gap-2">
+                <input id="new_city_ar" placeholder="اسم المدينة (عربي)" class="border rounded-xl p-2 text-xs flex-1" />
+                <input id="new_city_es" placeholder="Ciudad (ES)" class="border rounded-xl p-2 text-xs flex-1" />
+                <button onclick="addCity()" class="emerald-gradient text-white text-xs font-black px-4 rounded-xl">+ إضافة</button>
+              </div>
+              <div class="space-y-2">
+                ${appState.cities.map((c, idx) => `
+                  <div class="flex items-center justify-between gap-2 p-2.5 bg-ivoryBg rounded-xl border text-xs font-bold">
+                    <input value="${c.nameAr}" onchange="appState.cities[${idx}].nameAr = this.value; saveState();" class="bg-white border rounded p-1 w-1/3" />
+                    <input value="${c.nameEs}" onchange="appState.cities[${idx}].nameEs = this.value; saveState();" class="bg-white border rounded p-1 w-1/3" />
+                    <label><input type="checkbox" ${c.visible ? 'checked' : ''} onchange="appState.cities[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                    <button onclick="appState.cities.splice(${idx}, 1); saveState(); switchAdminTab('cities');" class="text-red-600 font-black">حذف</button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+              <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">إدارة أنواع الرحلات والتصنيفات</h4>
+              <div class="flex gap-2">
+                <input id="new_cat_ar" placeholder="اسم التصنيف (عربي)" class="border rounded-xl p-2 text-xs flex-1" />
+                <input id="new_cat_es" placeholder="Categoría (ES)" class="border rounded-xl p-2 text-xs flex-1" />
+                <button onclick="addCategory()" class="emerald-gradient text-white text-xs font-black px-4 rounded-xl">+ إضافة</button>
+              </div>
+              <div class="space-y-2">
+                ${appState.categories.map((c, idx) => `
+                  <div class="flex items-center justify-between gap-2 p-2.5 bg-ivoryBg rounded-xl border text-xs font-bold">
+                    <input value="${c.nameAr}" onchange="appState.categories[${idx}].nameAr = this.value; saveState();" class="bg-white border rounded p-1 w-1/3" />
+                    <input value="${c.nameEs}" onchange="appState.categories[${idx}].nameEs = this.value; saveState();" class="bg-white border rounded p-1 w-1/3" />
+                    <label><input type="checkbox" ${c.visible ? 'checked' : ''} onchange="appState.categories[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                    <button onclick="appState.categories.splice(${idx}, 1); saveState(); switchAdminTab('cities');" class="text-red-600 font-black">حذف</button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // TAB 4: HOTELS & MULTI-IMAGES
+      if (tab === 'hotels') {
+        container.innerHTML = `
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">+ إضافة فندق جديد</h4>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-3 text-xs font-bold">
+              <input id="nh_name" placeholder="اسم الفندق" class="border rounded-xl p-2.5" />
+              <select id="nh_city" class="border rounded-xl p-2.5"><option value="makkah">مكة المكرمة</option><option value="madinah">المدينة المنورة</option></select>
+              <select id="nh_stars" class="border rounded-xl p-2.5"><option value="5">5★ نجوم</option><option value="4">4★ نجوم</option><option value="3">3★ نجوم</option></select>
+              <input id="nh_dist" placeholder="المسافة عن الحرم (مثال: 20 متر)" class="border rounded-xl p-2.5" />
+              <input id="nh_img" placeholder="رابط صورة الفندق (URL)" dir="ltr" class="md:col-span-2 border rounded-xl p-2.5" />
+              <input id="nh_desc" placeholder="وصف الفندق ومميزاته" class="md:col-span-2 border rounded-xl p-2.5" />
+            </div>
+            <button onclick="addHotel()" class="emerald-gradient text-white font-black px-5 py-2.5 rounded-xl text-xs">+ إضافة الفندق</button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${appState.hotels.map((h, idx) => `
+              <div class="bg-white p-4 rounded-2xl border space-y-3 text-xs font-bold">
+                <div class="flex justify-between items-center">
+                  <input value="${h.name}" onchange="appState.hotels[${idx}].name = this.value; saveState();" class="font-black text-emeraldRoyal border rounded p-1.5 flex-1" />
+                  <label class="mx-2"><input type="checkbox" ${h.visible ? 'checked' : ''} onchange="appState.hotels[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                  <button onclick="appState.hotels.splice(${idx}, 1); saveState(); switchAdminTab('hotels');" class="text-red-600">حذف</button>
+                </div>
+                <div class="grid grid-cols-3 gap-2">
+                  <select onchange="appState.hotels[${idx}].city = this.value; saveState();" class="border rounded p-1.5">
+                    <option value="makkah" ${h.city === 'makkah' ? 'selected' : ''}>مكة المكرمة</option>
+                    <option value="madinah" ${h.city === 'madinah' ? 'selected' : ''}>المدينة المنورة</option>
+                  </select>
+                  <select onchange="appState.hotels[${idx}].stars = this.value; saveState();" class="border rounded p-1.5">
+                    <option value="5" ${h.stars === '5' ? 'selected' : ''}>5★</option>
+                    <option value="4" ${h.stars === '4' ? 'selected' : ''}>4★</option>
+                    <option value="3" ${h.stars === '3' ? 'selected' : ''}>3★</option>
+                  </select>
+                  <input value="${h.distance}" onchange="appState.hotels[${idx}].distance = this.value; saveState();" class="border rounded p-1.5" />
+                </div>
+                <textarea onchange="appState.hotels[${idx}].description = this.value; saveState();" class="w-full border rounded p-1.5" rows="2">${h.description}</textarea>
+                <div>
+                  <label class="block mb-1">صور الفندق (${(h.images || []).length} صور):</label>
+                  <div class="flex flex-wrap gap-2 items-center">
+                    ${(h.images || []).map((img, iIdx) => `
+                      <div class="relative w-14 h-10 rounded overflow-hidden border">
+                        <img src="${img}" class="w-full h-full object-cover" />
+                        <button onclick="appState.hotels[${idx}].images.splice(${iIdx}, 1); saveState(); switchAdminTab('hotels');" class="absolute top-0 right-0 bg-red-600 text-white text-[9px] px-1">✕</button>
+                      </div>
+                    `).join('')}
+                    <input type="file" accept="image/*" multiple onchange="addImagesToHotel(event, ${idx})" class="text-[11px] border rounded p-1" />
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      // TAB 5: MANASIK GUIDE & TRAVEL CHECKLIST
+      if (tab === 'manasik') {
+        const m = appState.manasik;
+        container.innerHTML = `
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">تعديل عناوين دليل المعتمر والحاج التفاعلي</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs font-bold">
+              <div><label>العنوان الرئيسي</label><input value="${m.mainTitle}" onchange="appState.manasik.mainTitle = this.value; saveState();" class="w-full border rounded-xl p-2.5 mt-1" /></div>
+              <div><label>عنوان قسم الأركان</label><input value="${m.stepsHeading}" onchange="appState.manasik.stepsHeading = this.value; saveState();" class="w-full border rounded-xl p-2.5 mt-1" /></div>
+              <div class="md:col-span-2"><label>الوصف الفرعي</label><input value="${m.mainSub}" onchange="appState.manasik.mainSub = this.value; saveState();" class="w-full border rounded-xl p-2.5 mt-1" /></div>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <div class="flex justify-between items-center border-b pb-2">
+              <h4 class="font-black text-emeraldRoyal text-lg">أركان وواجبات العمرة بالترتيب (${m.steps.length})</h4>
+              <button onclick="appState.manasik.steps.push({id:'m'+Date.now(), num:String(appState.manasik.steps.length+1), title:'خطوة جديدة', desc:'تفاصيل الخطوة...', verse:'', visible:true}); saveState(); switchAdminTab('manasik');" class="emerald-gradient text-white text-xs font-black px-3.5 py-2 rounded-xl">+ إضافة ركن / خطوة</button>
+            </div>
+            <div class="space-y-3">
+              ${m.steps.map((st, idx) => `
+                <div class="p-4 bg-ivoryBg rounded-2xl border space-y-2 text-xs font-bold">
+                  <div class="flex gap-2 items-center">
+                    <input value="${st.num}" onchange="appState.manasik.steps[${idx}].num = this.value; saveState();" class="w-12 text-center font-black border rounded p-1.5 bg-white" />
+                    <input value="${st.title}" onchange="appState.manasik.steps[${idx}].title = this.value; saveState();" class="flex-1 font-black border rounded p-1.5 bg-white" />
+                    <label class="flex items-center gap-1"><input type="checkbox" ${st.visible !== false ? 'checked' : ''} onchange="appState.manasik.steps[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                    <button onclick="appState.manasik.steps.splice(${idx}, 1); saveState(); switchAdminTab('manasik');" class="text-red-600 font-black px-2">حذف</button>
+                  </div>
+                  <textarea onchange="appState.manasik.steps[${idx}].desc = this.value; saveState();" class="w-full border rounded p-2 bg-white" rows="2">${st.desc}</textarea>
+                  <input value="${st.verse || ''}" placeholder="آية قرآنية أو دعاء مأثور (اختياري)" onchange="appState.manasik.steps[${idx}].verse = this.value; saveState();" class="w-full border rounded p-2 bg-white font-spiritual text-sm" />
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <div class="flex justify-between items-center border-b pb-2">
+              <h4 class="font-black text-emeraldRoyal text-lg">قائمة تجهيز السفر (${appState.checklist.length})</h4>
+              <button onclick="appState.checklist.push({id:'chk'+Date.now(), text:'عنصر تجهيز جديد', visible:true}); saveState(); switchAdminTab('manasik');" class="gold-gradient text-emeraldDeep text-xs font-black px-3.5 py-2 rounded-xl">+ إضافة عنصر للقائمة</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs font-bold">
+              ${appState.checklist.map((item, idx) => `
+                <div class="flex items-center gap-2 p-2.5 bg-ivoryBg rounded-xl border">
+                  <input value="${item.text}" onchange="appState.checklist[${idx}].text = this.value; saveState();" class="flex-1 border rounded p-1.5 bg-white" />
+                  <label class="flex items-center gap-1"><input type="checkbox" ${item.visible !== false ? 'checked' : ''} onchange="appState.checklist[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                  <button onclick="appState.checklist.splice(${idx}, 1); saveState(); switchAdminTab('manasik');" class="text-red-600 font-black">حذف</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      // TAB 6: STATS, STEPS & TESTIMONIALS
+      if (tab === 'stats') {
+        container.innerHTML = `
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">تعديل الإحصائيات (+15 سنة، 100%، 0m، 24/7)</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs font-bold">
+              ${appState.stats.map((s, idx) => `
+                <div class="p-3 bg-ivoryBg rounded-xl border space-y-2">
+                  <div class="flex gap-2">
+                    <input value="${s.value}" onchange="appState.stats[${idx}].value = this.value; saveState();" class="w-24 font-black text-emeraldRoyal border rounded p-1.5" />
+                    <input value="${s.labelAr}" onchange="appState.stats[${idx}].labelAr = this.value; saveState();" class="flex-1 border rounded p-1.5" />
+                    <label class="flex items-center gap-1"><input type="checkbox" ${s.visible ? 'checked' : ''} onchange="appState.stats[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">تعديل خطوات رحلتكم المباركة معنا</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs font-bold">
+              ${appState.steps.map((st, idx) => `
+                <div class="p-3 bg-ivoryBg rounded-xl border space-y-2">
+                  <div class="flex justify-between">
+                    <input value="${st.title}" onchange="appState.steps[${idx}].title = this.value; saveState();" class="font-black border rounded p-1.5 flex-1" />
+                    <label class="mr-2 flex items-center gap-1"><input type="checkbox" ${st.visible ? 'checked' : ''} onchange="appState.steps[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                  </div>
+                  <textarea onchange="appState.steps[${idx}].desc = this.value; saveState();" class="w-full border rounded p-1.5" rows="2">${st.desc}</textarea>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border space-y-4">
+            <div class="flex justify-between items-center border-b pb-2">
+              <h4 class="font-black text-emeraldRoyal text-lg">شهادات المعتمرين والحجاج</h4>
+              <button onclick="appState.testimonials.push({id:'t'+Date.now(), author:'معتمر جديد — إسبانيا', text:'تجربة إيمانية رائعة مع أسفار طيبة.', visible:true}); saveState(); switchAdminTab('stats');" class="emerald-gradient text-white text-xs font-black px-3 py-1.5 rounded-lg">+ إضافة شهادة</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs font-bold">
+              ${appState.testimonials.map((t, idx) => `
+                <div class="p-3 bg-ivoryBg rounded-xl border space-y-2">
+                  <input value="${t.author}" onchange="appState.testimonials[${idx}].author = this.value; saveState();" class="w-full font-black border rounded p-1.5" />
+                  <textarea onchange="appState.testimonials[${idx}].text = this.value; saveState();" class="w-full border rounded p-1.5" rows="3">${t.text}</textarea>
+                  <div class="flex justify-between">
+                    <label><input type="checkbox" ${t.visible ? 'checked' : ''} onchange="appState.testimonials[${idx}].visible = this.checked; saveState();" /> إظهار</label>
+                    <button onclick="appState.testimonials.splice(${idx}, 1); saveState(); switchAdminTab('stats');" class="text-red-600">حذف</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      // TAB 7: SECURITY / CHANGE PASSCODE
+      if (tab === 'security') {
+        container.innerHTML = `
+          <div class="bg-white p-6 rounded-2xl shadow-sm border max-w-md mx-auto space-y-4">
+            <h4 class="font-black text-emeraldRoyal text-lg border-b pb-2">تغيير الرمز السري للوحة التحكم</h4>
+            <p class="text-xs text-gray-500">الرمز الحالي: <strong dir="ltr">${appState.passcode}</strong></p>
+            <div>
+              <label class="block text-xs font-bold mb-1">الرمز السري الجديد</label>
+              <input id="new_admin_pass" type="text" dir="ltr" placeholder="أدخل الرمز الجديد..." class="w-full border rounded-xl p-3 font-black" />
+            </div>
+            <button onclick="updatePasscode()" class="w-full emerald-gradient text-white font-black py-3 rounded-xl shadow">تحديث الرمز السري وحفظه</button>
+            <p id="passSavedMsg" class="text-xs font-bold text-green-600 hidden text-center">✓ تم تغيير الرمز السري بنجاح!</p>
+          </div>
+        `;
+      }
+    }
+
+    // Admin Action Helpers
+    function saveGeneralSettings() {
+      const g = appState.general;
+      g.agencyNameAr = document.getElementById('cms_name_ar').value;
+      g.agencyNameEs = document.getElementById('cms_name_es').value;
+      g.sloganAr = document.getElementById('cms_slogan_ar').value;
+      g.sloganEs = document.getElementById('cms_slogan_es').value;
+      g.managerName = document.getElementById('cms_manager').value;
+      g.whatsapp = document.getElementById('cms_wa').value;
+      g.email = document.getElementById('cms_email').value;
+      g.address = document.getElementById('cms_addr').value;
+      g.logoUrl = document.getElementById('cms_logo_url').value;
+      g.footerLinksTitle = document.getElementById('cms_flinks_title').value;
+      g.footerContactTitle = document.getElementById('cms_fcontact_title').value;
+      g.footerDesc = document.getElementById('cms_fdesc').value;
+      g.copyright = document.getElementById('cms_copy').value;
+      saveState();
+    }
+
+    function uploadLogoFile(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        appState.general.logoUrl = evt.target.result;
+        document.getElementById('cms_logo_url').value = evt.target.result;
+        saveState();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function addNewPackage() {
+      const title = document.getElementById('np_title').value.trim();
+      if (!title) return;
+      const urls = document.getElementById('np_imgs').value.split(',').map(s => s.trim()).filter(Boolean);
+      const newPkg = {
+        id: 'pkg-' + Date.now(),
+        category: document.getElementById('np_cat').value,
+        badge: document.getElementById('np_badge').value || 'عرض جديد 2027',
+        title: title,
+        departureCity: document.getElementById('np_city').value,
+        dates: document.getElementById('np_dates').value || '2027',
+        duration: document.getElementById('np_dur').value || '15 يوماً',
+        makkahHotel: document.getElementById('np_makkah').value || 'فندق قريب من الحرم',
+        madinahHotel: document.getElementById('np_madinah').value || 'فندق قريب من المسجد النبوي',
+        hotelStars: '5',
+        priceQuad: Number(document.getElementById('np_p4').value) || 1650,
+        priceTriple: Number(document.getElementById('np_p3').value) || 1800,
+        priceDouble: Number(document.getElementById('np_p2').value) || 1990,
+        visible: true,
+        images: urls.length ? urls : ['https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=80'],
+        description: document.getElementById('np_desc').value || 'رحلة متكاملة بإشراف أسفار طيبة للحج والعمرة.',
+        itinerary: ['تنظيم متكامل بإشراف الأستاذ ناجي الرايس.']
+      };
+
+      const fileInput = document.getElementById('np_files');
+      if (fileInput.files && fileInput.files.length > 0) {
+        const uploaded = [];
+        let loadedCount = 0;
+        Array.from(fileInput.files).forEach(f => {
+          const r = new FileReader();
+          r.onload = (ev) => {
+            uploaded.push(ev.target.result);
+            loadedCount++;
+            if (loadedCount === fileInput.files.length) {
+              newPkg.images = uploaded;
+              appState.packages.unshift(newPkg);
+              saveState();
+              switchAdminTab('packages');
+            }
+          };
+          r.readAsDataURL(f);
+        });
+      } else {
+        appState.packages.unshift(newPkg);
+        saveState();
+        switchAdminTab('packages');
+      }
+    }
+
+    function addImagesToPackage(e, pkgIdx) {
+      const files = e.target.files;
+      if (!files || !files.length) return;
+      Array.from(files).forEach(f => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          if (!appState.packages[pkgIdx].images) appState.packages[pkgIdx].images = [];
+          appState.packages[pkgIdx].images.push(ev.target.result);
+          saveState();
+          switchAdminTab('packages');
+        };
+        reader.readAsDataURL(f);
+      });
+    }
+
+    function addImagesToHotel(e, hotelIdx) {
+      const files = e.target.files;
+      if (!files || !files.length) return;
+      Array.from(files).forEach(f => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          if (!appState.hotels[hotelIdx].images) appState.hotels[hotelIdx].images = [];
+          appState.hotels[hotelIdx].images.push(ev.target.result);
+          saveState();
+          switchAdminTab('hotels');
+        };
+        reader.readAsDataURL(f);
+      });
+    }
+
+    function addCity() {
+      const ar = document.getElementById('new_city_ar').value.trim();
+      const es = document.getElementById('new_city_es').value.trim();
+      if (!ar) return;
+      appState.cities.push({ id: 'c' + Date.now(), nameAr: ar, nameEs: es || ar, visible: true });
+      saveState();
+      switchAdminTab('cities');
+    }
+
+    function addCategory() {
+      const ar = document.getElementById('new_cat_ar').value.trim();
+      const es = document.getElementById('new_cat_es').value.trim();
+      if (!ar) return;
+      appState.categories.push({ id: 'cat_' + Date.now(), nameAr: ar, nameEs: es || ar, visible: true });
+      saveState();
+      switchAdminTab('cities');
+    }
+
+    function addHotel() {
+      const name = document.getElementById('nh_name').value.trim();
+      if (!name) return;
+      appState.hotels.push({
+        id: 'h' + Date.now(),
+        name: name,
+        city: document.getElementById('nh_city').value,
+        stars: document.getElementById('nh_stars').value,
+        distance: document.getElementById('nh_dist').value || 'قريب من الحرم',
+        description: document.getElementById('nh_desc').value || 'فندق معتمد لضيوف أسفار طيبة.',
+        features: ['قريب من الحرم', 'خدمة راقية', 'غرف عائلية'],
+        visible: true,
+        images: [document.getElementById('nh_img').value.trim() || 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80']
+      });
+      saveState();
+      switchAdminTab('hotels');
+    }
+
+    function updatePasscode() {
+      const val = document.getElementById('new_admin_pass').value.trim();
+      if (!val) return;
+      appState.passcode = val;
+      saveState();
+      document.getElementById('passSavedMsg').classList.remove('hidden');
+    }
+
+    // Initialize Site Immediately on DOMContentLoaded
+    window.addEventListener('DOMContentLoaded', () => {
+      appState = loadAndHealState();
+      renderAll();
+    });
+  </script>
+</body>
+</html>
